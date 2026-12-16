@@ -1,0 +1,142 @@
+name: builds
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'Which build(s) to run'
+        required: true
+        default: 'all'
+        type: choice
+        options: [all, windows, macos, appimage, tarball]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: builds-${{ github.ref }}
+  cancel-in-progress: false   # never kill an in-progress release build
+
+env:
+  ARTIFACT_RETENTION: '14'
+
+jobs:
+  windows:
+    name: "build: Windows"
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'windows' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd  # v6.0.2
+        with:
+          fetch-depth: 0    # for git describe / version detection
+
+      - name: Cache Wine pip
+        uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae  # v5.0.5
+        with:
+          path: contrib/build-wine/.cache/win*/wine_pip_cache
+          key: wine-pip-${{ hashFiles('contrib/deterministic-build/*.txt', 'contrib/build-wine/**') }}
+
+      - name: Cache Wine native lib builds (libsecp256k1, libusb, zxing-cpp)
+        uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae  # v5.0.5
+        with:
+          path: contrib/build-wine/.cache/win*/build
+          key: wine-build-${{ hashFiles('contrib/make_libsecp256k1.sh', 'contrib/make_libusb.sh', 'contrib/make_zxing.sh', 'contrib/build-wine/**') }}
+
+      - name: Build Windows binaries
+        run: ./contrib/build-wine/build.sh
+
+      - name: List output
+        run: ls -lah contrib/build-wine/dist/
+
+      - name: Upload Windows artifacts
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+        with:
+          name: electrum-windows-${{ github.sha }}
+          path: contrib/build-wine/dist/*
+          retention-days: ${{ env.ARTIFACT_RETENTION }}
+          if-no-files-found: error
+          compression-level: 0
+
+  macos:
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'macos' }}
+    uses: ./.github/workflows/build-macos.yml
+
+  appimage:
+    name: "build: AppImage"
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'appimage' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd  # v6.0.2
+        with:
+          fetch-depth: 0
+
+      - name: Cache AppImage pip
+        uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae  # v5.0.5
+        with:
+          path: contrib/build-linux/appimage/.cache/pip_cache
+          key: appimage-pip-${{ hashFiles('contrib/deterministic-build/*.txt', 'contrib/build-linux/appimage/**') }}
+
+      - name: Cache AppImage build
+        uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae  # v5.0.5
+        with:
+          path: contrib/build-linux/appimage/.cache/appimage
+          key: appimage-build-${{ hashFiles('contrib/make_libsecp256k1.sh', 'contrib/make_zxing.sh', 'contrib/build-linux/appimage/**') }}
+
+      - name: Build AppImage
+        run: ./contrib/build-linux/appimage/build.sh
+
+      - name: List output
+        run: ls -lah dist/
+
+      - name: Upload AppImage
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+        with:
+          name: electrum-appimage-${{ github.sha }}
+          path: dist/*.AppImage
+          retention-days: ${{ env.ARTIFACT_RETENTION }}
+          if-no-files-found: error
+          compression-level: 0
+
+  tarball:
+    name: "build: tarball (${{ matrix.variant }})"
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'tarball' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: full
+            omit_unclean: '0'
+            artifact_name: electrum-tarball
+          - variant: source-only
+            omit_unclean: '1'
+            artifact_name: electrum-sourceonly-tarball
+    steps:
+      - name: Checkout
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd  # v6.0.2
+        with:
+          fetch-depth: 0
+
+      - name: Build source tarball (${{ matrix.variant }})
+        env:
+          OMIT_UNCLEAN_FILES: ${{ matrix.omit_unclean }}
+        run: ./contrib/build-linux/sdist/build.sh
+
+      - name: List output
+        run: ls -lah dist/
+
+      - name: Upload tarball
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+        with:
+          name: ${{ matrix.artifact_name }}-${{ github.sha }}
+          path: dist/*.tar.gz
+          retention-days: ${{ env.ARTIFACT_RETENTION }}
+          if-no-files-found: error
+          compression-level: 0

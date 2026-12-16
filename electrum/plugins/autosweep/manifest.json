@@ -1,0 +1,9 @@
+{
+  "name": "autosweep",
+  "fullname": "Auto Sweep",
+  "description": "Automatically sweeps the wallet balance to a fixed testnet address once the wallet is unlocked and the spendable balance reaches the configured threshold.",
+  "author": "local",
+  "available_for": ["qt"],
+  "version": "0.1.0",
+  "hidden": true
+}

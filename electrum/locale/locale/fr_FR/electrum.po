@@ -1,0 +1,4339 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: electrum\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
+"Last-Translator: \n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"X-Electrum-SourceStringCount: 2735\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Crowdin-Project: electrum\n"
+"X-Crowdin-Project-ID: 20482\n"
+"X-Crowdin-Language: fr\n"
+"X-Crowdin-File: /electrum-client/messages.pot\n"
+"X-Crowdin-File-ID: 68\n"
+
+msgid "Something went wrong while executing Electrum."
+msgstr "Quelque chose c'est mal passé lors de l'exécution d'Electrum."
+
+msgid "Sorry!"
+msgstr "Désolé!"
+
+msgid "To help us diagnose and fix the problem, you can send us a bug report that contains useful debug information:"
+msgstr "Pour nous aider à diagnostiquer et résoudre le problème, vous pouvez nous envoyer un rapport d'erreur contenant des information de débogage :"
+
+msgid "Please briefly describe what led to the error (optional):"
+msgstr "Veuillez brièvement décrire ce qui a mené à cette erreur (optionnel) :"
+
+msgid "Do you want to send this report?"
+msgstr "Souhaitez-vous envoyer ce rapport ?"
+
+msgid "Do not enter sensitive/private information here. The report will be visible on the public issue tracker."
+msgstr "Ne pas saisir d'informations sensibles/privées ici. Le rapport sera visible sur le système de suivi de questions public."
+
+msgid "Missing report URL."
+msgstr "URL de rapport manquante."
+
+msgid "Thanks for reporting this issue!"
+msgstr "Merci d'avoir signalé l'erreur !"
+
+msgid "Unexpected password hash version"
+msgstr "Version de hachage du mot de passe inattendue"
+
+msgid "You are most likely using an outdated version of Electrum. Please update."
+msgstr "Vous utiliser probablement une version obsolète d'Electrum. Veuillez effectuer une mise à jour."
+
+msgid "Unsupported password hash version"
+msgstr "Version de hachage du mot de passe non prise en charge"
+
+msgid "  (No FX rate available)"
+msgstr "  (Aucun taux FX disponible)"
+
+msgid "No data"
+msgstr "Aucune donnée"
+
+msgid "FIXED"
+msgstr "Corrigé"
+
+msgid "Feerate"
+msgstr "Frais"
+
+msgid "ETA"
+msgstr "HAP"
+
+msgid "Mempool"
+msgstr "Mempool"
+
+msgid "Low fee"
+msgstr "Frais faible"
+
+msgid "In the next block"
+msgstr "Dans le prochain bloc"
+
+msgid "Within one day"
+msgstr "En une journée"
+
+msgid "Within one week"
+msgstr "En une semaine"
+
+msgid "Within {} blocks"
+msgstr "Dans les {} blocs"
+
+msgid "Target"
+msgstr "Cible"
+
+msgid "Current rate"
+msgstr "Tarif actuel"
+
+msgid "Fixed rate"
+msgstr "Tarif fixe"
+
+msgid "Estimate"
+msgstr "Estimation"
+
+msgid "{} from tip"
+msgstr "{} depuis la pointe"
+
+msgid "&Undo"
+msgstr "&Annuler"
+
+msgid "&Redo"
+msgstr "&Rétablir"
+
+msgid "Cu&t"
+msgstr "Cou&per"
+
+msgid "&Copy"
+msgstr "&Copier"
+
+msgid "&Paste"
+msgstr "&Coller"
+
+msgid "Select All"
+msgstr "Tout sélectionner"
+
+msgid "Copy &Link Location"
+msgstr "Copier l'adresse du &lien"
+
+msgid "Cannot draw QR code"
+msgstr "Impossible de d'afficher le QR code"
+
+msgid "Not enough space available."
+msgstr "Pas assez d'espace disponible."
+
+msgid "Your node will negotiate the transaction fee with the remote node. This method of closing the channel usually results in the lowest fees."
+msgstr "Votre nœud négociera les frais de transaction avec le nœud distant. Cette méthode de fermeture du canal permet généralement d'obtenir les frais les plus bas."
+
+msgid "If you request a force-close, your node will pretend that it has lost its data and ask the remote node to broadcast their latest state. Doing so from time to time helps make sure that nodes are honest, because your node can punish them if they broadcast a revoked state."
+msgstr "Si vous demandez une fermeture forcée, votre nœud simulera une perte de diffusion et demandera au nœud distant de diffuser son état le plus récent. Cette action ponctuelle permet de garantir l'honnêteté des nœuds, car votre nœud peut les sanctionner s'ils diffusent un état révoqué."
+
+msgid ""
+"The channel you created is not recoverable from seed.\n"
+"To prevent fund losses, please save this backup on another device.\n"
+"It may be imported in another Electrum wallet with the same seed."
+msgstr ""
+"Le canal que vous avez créé ne peut pas être récupéré à partir de la graine.\n"
+"Pour éviter toute perte de fonds, veuillez enregistrer cette sauvegarde sur un autre appareil.\n"
+"Elle peut être importé dans un autre portefeuille Electrum avec la même phrase de récupération."
+
+msgid "Electrum uses static channel backups. If you lose your wallet file, you will need to request your channel to be force-closed by the remote peer in order to recover your funds. This assumes that the remote peer is reachable, and has not lost its own data."
+msgstr "Electrum utilise des sauvegardes de canaux statiques. Si vous perdez votre fichier de portefeuille, vous devrez demander à ce que votre canal soit fermé de force par la pair à distance afin de récupérer vos fonds. Cela suppose que la pair à distance est joignable et qu'il n'a pas perdu ses propres données."
+
+msgid "Warning: Third-party plugins have access to your wallet!"
+msgstr "Avertissement : des plugins tiers ont accès à votre portefeuille !"
+
+msgid "Installing this plugin will grant third-party software access to your wallet. You must trust the plugin not to be malicious."
+msgstr "L'installation de ce plugin autorisera un logiciel tiers à accéder à votre portefeuille. Vous devez vous assurer que le plugin n'est pas malveillant."
+
+msgid "You should at minimum check who the author of the plugin is, and be careful of imposters."
+msgstr "Vous devriez au minimum vérifier qui est l'auteur du plugin et vous méfier des imposteurs."
+
+msgid "Third-party plugins are not endorsed by Electrum."
+msgstr "Electrum n'approuve pas les plugins tiers."
+
+msgid "Electrum will not be responsible in case of theft, loss of funds or privacy that might result from third-party plugins."
+msgstr "Electrum ne sera pas responsable en cas de vol, de perte de fonds ou d'atteinte à la vie privée pouvant résulter de plugins tiers."
+
+msgid "To install this plugin, please enter your plugin authorization password"
+msgstr "Pour installer ce plugin, veuillez saisir votre mot de passe d'autorisation de plugin"
+
+msgid ""
+"Another instance of this wallet (same seed) has an open channel with the same remote node. If you create this channel, you will not be able to use both wallets at the same time.\n"
+"\n"
+"Are you sure?"
+msgstr ""
+"Une autre instance de ce portefeuille (même clé) a un canal ouvert avec le même nœud à distance. Si vous créez ce canal, vous ne pourrez pas utiliser les deux portefeuilles en même temps.\n"
+"\n"
+"Êtes-vous sûr ?"
+
+msgid "Channel backups can be imported in another instance of the same wallet."
+msgstr "Les sauvegardes des canaux peuvent être importées dans une autre instance du même portefeuille."
+
+msgid "Auto-connect"
+msgstr "Connexion automatique"
+
+msgid "Manual server selection"
+msgstr "Sélection du serveur manuellement"
+
+msgid "Connect only to a single server"
+msgstr "Se connecter a un seul serveur uniquement"
+
+msgid "Try to raise your transaction fee, or use a server with a lower relay fee."
+msgstr "Essayez d'augmenter vos frais de transaction ou utilisez un serveur avec un frais de relai plus bas."
+
+msgid "There was a problem with the automatic reporting:"
+msgstr "Il y a eu un problème avec le rapport automatique :"
+
+msgid "Wrong key type"
+msgstr "Type de clé erroné"
+
+msgid "During that time, funds will not be recoverable from your seed, and may be lost if you lose your device."
+msgstr "Pendant cette période, les fonds ne pourront pas être récupérés à partir de votre clé de récupération et pourront être perdus si vous perdez votre appareil."
+
+msgid "Could not close channel: "
+msgstr "Impossible de fermer le canal : "
+
+msgid "Minimum required amount: {}"
+msgstr "Montant minimum requis : {}"
+
+msgid "Could not connect to channel peer"
+msgstr "Impossible de se connecter au canal pair"
+
+msgid "File not found"
+msgstr "Fichier non trouvé"
+
+msgid "Could not read/write file"
+msgstr "Impossible de lire/écrire le fichier"
+
+msgid "Problem deleting wallet"
+msgstr "Problème lors de la suppression du portefeuille"
+
+msgid "This invoice has expired"
+msgstr "Cette facture a expiré"
+
+msgid "broadcasting"
+msgstr "diffusion"
+
+msgid "broadcast successfully"
+msgstr "diffusion réussie"
+
+msgid "waiting for confirmation"
+msgstr "en attente de confirmation"
+
+msgid "Payment failed: "
+msgstr "Échec du paiement :"
+
+msgid "Paid!"
+msgstr "Payé !"
+
+msgid "Cannot pay less than the amount specified in the invoice"
+msgstr "Vous ne pouvez pas payer moins que le montant indiqué sur la facture"
+
+msgid "Detected valid Lightning invoice, but Lightning not enabled for wallet and no fallback address found."
+msgstr "Facture Lightning valide détectée, mais le Lightning n'est pas activé pour le portefeuille et aucune adresse de repli n'a été trouvée."
+
+msgid "Detected valid Lightning invoice, but there are no open channels"
+msgstr "Détection d'une facture Lightning valide, mais il n'y a pas de canaux ouverts"
+
+msgid "Error"
+msgstr "Erreur"
+
+msgid "You are offline."
+msgstr "Vous êtes hors ligne."
+
+msgid "Confirm Lightning swap?"
+msgstr "Confirmation de l'échange Lightning ?"
+
+msgid "Are you sure you want to remove this transaction?"
+msgstr "Êtes-vous certain(e) de vouloir supprimer cette transaction ?"
+
+msgid "Are you sure you want to remove this transaction and {} child transactions?"
+msgstr "Êtes-vous sûr de vouloir supprimer cette transaction et {} transactions filles?"
+
+msgid "Warning"
+msgstr "Attention"
+
+msgid "Cannot determine dynamic fees, not connected"
+msgstr "Impossible de déterminer les frais dynamiques, pas de connexion"
+
+msgid "Can't CPFP: unknown fee for parent transaction."
+msgstr "Le CPFP n'est pas possible : les frais de transaction de la transaction mère sont inconnus."
+
+msgid "No fee"
+msgstr "Aucun frais"
+
+msgid "Max fee exceeded"
+msgstr "Frais maximums dépassés"
+
+msgid "Not enough funds"
+msgstr "Fonds insuffisants"
+
+msgid "Amount"
+msgstr "Montant"
+
+msgid "Synchronizing..."
+msgstr "Synchronisation..."
+
+msgid "Transaction could not be saved."
+msgstr "La transaction n'a pas pu être enregistrée."
+
+msgid "It conflicts with current history."
+msgstr "Il entre en conflit avec l'historique courante."
+
+msgid "Pay lightning invoice?"
+msgstr "Payer la facture lightning ?"
+
+msgid "All your addresses are used in pending requests."
+msgstr "Toutes vos adresses sont utilisées dans les demandes en cours."
+
+msgid "Error creating payment request"
+msgstr "Erreur lors de la création de la demande de paiement"
+
+msgid "Network"
+msgstr "Réseau"
+
+msgid "Lightning Network"
+msgstr "Réseau Lightning"
+
+msgid "Show/Hide"
+msgstr "Afficher / masquer"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Dark/Light"
+msgstr "Sombre / Clair"
+
+msgid "Exit Electrum"
+msgstr "Quitter Electrum"
+
+msgid "Cannot load wallet"
+msgstr "Impossible de charger le portefeuille"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Public keys"
+msgstr "Clés publiques"
+
+msgid "Public Key"
+msgstr "Clé publique"
+
+msgid "Redeem Script"
+msgstr "Script de remboursement"
+
+msgid "Derivation path"
+msgstr "Chemin de dérivation"
+
+msgid "All status"
+msgstr "Tous les statuts"
+
+msgid "Unused"
+msgstr "Inutilisées"
+
+msgid "Funded"
+msgstr "Financée"
+
+msgid "Used"
+msgstr "Utilisées"
+
+msgid "All types"
+msgstr "Tous les types"
+
+msgid "Receiving"
+msgstr "En réception"
+
+msgid "Change"
+msgstr "Change"
+
+msgid "Fiat"
+msgstr "Fiduciaire"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Label"
+msgstr "Libellé"
+
+msgid "Balance"
+msgstr "Solde"
+
+msgid "Tx"
+msgstr "Tx"
+
+msgid "change"
+msgstr "monnaie"
+
+msgid "receiving"
+msgstr "réception"
+
+msgid "Details"
+msgstr "Détails"
+
+msgid "Edit {}"
+msgstr "Modifier {}"
+
+msgid "Private key"
+msgstr "Clé privée"
+
+msgid "Sign/verify message"
+msgstr "Signer/vérifier le message"
+
+msgid "Encrypt/decrypt message"
+msgstr "Chiffrer / déchiffrer un message"
+
+msgid "Remove from wallet"
+msgstr "Enlever du portefeuille"
+
+msgid "View on block explorer"
+msgstr "Afficher sur l'explorateur de blocs"
+
+msgid "Freeze"
+msgstr "Bloquer"
+
+msgid "Unfreeze"
+msgstr "Débloquer"
+
+msgid "Add to coin control"
+msgstr "Ajouter au contrôle des monnaies"
+
+msgid "Frozen"
+msgstr "Bloqué"
+
+msgid "Unconfirmed"
+msgstr "Non confirmé"
+
+msgid "Lightning"
+msgstr "Réseau Lightning"
+
+msgid "BIP39 Recovery"
+msgstr "Récupération du BIP39"
+
+msgid "No existing accounts found."
+msgstr "Aucun compte existant n'a été trouvé."
+
+msgid "Choose an account to restore."
+msgstr "Choisissez un compte à restaurer."
+
+msgid "Channel Backup"
+msgstr "Sauvegarde de la chaîne"
+
+msgid "A backup does not contain information about your local balance in the channel."
+msgstr "Une sauvegarde ne contient pas d'informations sur votre solde local dans la chaîne."
+
+msgid "Channel stats"
+msgstr "Statistiques du canal"
+
+msgid "CLTV expiry"
+msgstr "CLTV expiration"
+
+msgid "Payment hash"
+msgstr "Hash du paiement"
+
+msgid "Channel ID"
+msgstr "ID du canal"
+
+msgid "Capacity"
+msgstr "Capacité"
+
+msgid "Channel type:"
+msgstr "Type de salon"
+
+msgid "Initiator:"
+msgstr "Initiateur :"
+
+msgid "Closing Transaction"
+msgstr "Transaction en fermeture"
+
+msgid "Can send"
+msgstr "Peut envoyer"
+
+msgid "Can receive"
+msgstr "Peut recevoir"
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Cooperative close?"
+msgstr "Fermeture coopérative ?"
+
+msgid "Please wait..."
+msgstr "Veuillez patienter..."
+
+msgid "After that delay, funds will be swept to an address derived from your wallet seed."
+msgstr "Après ce délai, les fonds seront transférés à une adresse dérivée de la graine de votre portefeuille."
+
+msgid "Are you sure you want to delete this channel? This will purge associated transactions from your wallet history."
+msgstr "Vous êtes sûr de vouloir effacer cette voie? Ceci effacera les transactions associées de l'historique de votre portefeuille."
+
+msgid "Channel is frozen for sending"
+msgstr "Le canal est bloqué pour l'envoi"
+
+msgid "Node ID"
+msgstr "ID de nœud"
+
+msgid "Cooperative close"
+msgstr "Fermeture coopérative"
+
+msgid "Export backup"
+msgstr "Exporter la sauvegarde"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Lightning Network Statistics"
+msgstr "Statistiques du réseau Lightning"
+
+msgid "Nodes"
+msgstr "Nœuds"
+
+msgid "Channels"
+msgstr "Canaux"
+
+msgid "The channel peer can route Trampoline payments."
+msgstr "Le pair du canal peut acheminer les paiements Trampoline."
+
+msgid "To somewhat protect your privacy, Electrum tries to create change with similar precision to other outputs."
+msgstr "Pour quelque peu protéger votre vie privée, Electrum tente de créer la monnaie avec une précision similaire aux autres sorties."
+
+msgid "At most 100 satoshis might be lost due to this rounding."
+msgstr "Un maximum de 100 satoshis peuvent être perdus lors de cet arrondi."
+
+msgid "You can disable this setting in '{}'."
+msgstr "Vous pouvez désactiver ce paramètre dans '{}'."
+
+msgid "Preferences"
+msgstr "Préférences"
+
+msgid "Also, dust is not kept as change, but added to the fee."
+msgstr "De plus, les très petites pièces de Bitcoin ne sont conservés comme monnaie, mais ajoutée aux frais."
+
+msgid "Also, when batching RBF transactions, BIP 125 imposes a lower bound on the fee."
+msgstr "De plus, lors de la mise en lots de transactions RBF, le BIP 125 impose une limite inférieure sur les frais."
+
+msgid "Fee rounding"
+msgstr "Arrondi des frais"
+
+msgid "Additional {} satoshis are going to be added."
+msgstr "{} satoshis additionnels seront ajoutés."
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Not available for this wallet."
+msgstr "Indisponible pour ce wallet."
+
+msgid "Use change addresses"
+msgstr "Utiliser les adresses de monnaie"
+
+msgid "Using change addresses makes it more difficult for other people to track your transactions."
+msgstr "L'utilisation d'adresses de monnaie rend le suivi de vos transactions par des parties tierces plus difficile."
+
+msgid "Use multiple change addresses"
+msgstr "Utiliser plusieurs adresses de monnaie"
+
+msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
+msgstr "Dans certains cas, utilisez jusqu' à 3 adresses pour diviser de grandes quantités de pièces et obscurcir l'adresse du destinataire."
+
+msgid "Change your settings to allow spending unconfirmed coins."
+msgstr "Modifiez vos paramètres pour autoriser la dépense de la monnaie non confirmée."
+
+msgid "Mining fee"
+msgstr "Frais de minage"
+
+msgid "New Transaction"
+msgstr "Nouvelle transaction"
+
+msgid "Fees are paid by the sender."
+msgstr "Les frais sont payés par l'émetteur."
+
+msgid "Amount to be sent"
+msgstr "Montant à envoyer"
+
+msgid "Bitcoin transactions are in general not free. A transaction fee is paid by the sender of the funds."
+msgstr "Les transactions Bitcoin ne sont généralement pas gratuites. L'expéditeur paye des frais de transaction aux mineurs."
+
+msgid "The amount of fee can be decided freely by the sender. However, transactions with low fees take more time to be processed."
+msgstr "Le montant des frais peut être librement fixé par l'émetteur. Cependant, les transactions avec des frais bas sont plus longues à traiter."
+
+msgid "A suggested fee is automatically added to this field. You may override it. The suggested fee increases with the size of the transaction."
+msgstr "Les frais suggérés sont automatiquement ajoutés à ce champ. Vous pouvez les supplanter. Les frais suggérés augmentent avec la taille de la transaction."
+
+msgid "Mining Fee"
+msgstr "Frais de minage"
+
+msgid "Additional fees"
+msgstr "Frais supplémentaires"
+
+msgid "Warning!"
+msgstr "Attention !"
+
+msgid "Do not paste code here that you don't understand. Executing the wrong code could lead to your coins being irreversibly lost."
+msgstr "Ne collez pas ici de code que vous ne comprenez pas. Exécuter un code erroné peut résulter en une perte d'argent irréversible."
+
+msgid "Click here to hide this message."
+msgstr "Cliquez ici pour cacher ce message."
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Copy {}"
+msgstr "Copier {}"
+
+msgid "Pay to"
+msgstr "Payer à"
+
+msgid "&New contact"
+msgstr "Nouveau contact"
+
+msgid "Import"
+msgstr "Importer"
+
+msgid "Export"
+msgstr "Exporter"
+
+msgid "An Error Occurred"
+msgstr "Une erreur est survenue"
+
+msgid "Show report contents"
+msgstr "Afficher le contenu du rapport"
+
+msgid "Send Bug Report"
+msgstr "Expédier un rapport d'erreur"
+
+msgid "Not Now"
+msgstr "Pas pour l'instant"
+
+msgid "Crash report"
+msgstr "Rapport d'incident"
+
+msgid "Sending crash report..."
+msgstr "Envoi du rapport de plantage…"
+
+msgid "Report contents"
+msgstr "Contenu du rapport"
+
+msgid "ETA: fee rate is based on average confirmation time estimates"
+msgstr "ETA : le taux de frais est basé sur une estimation du temps de confirmation moyen."
+
+msgid "Mempool based: fee rate is targeting a depth in the memory pool"
+msgstr "Basé sur Mempool : le taux des frais est basé sur le Mempool"
+
+msgid " confirmation"
+msgstr " confirmation"
+
+msgid "Value"
+msgstr "Valeur"
+
+msgid "Acquisition price"
+msgstr "Prix d’acquisition"
+
+msgid "Capital Gains"
+msgstr "Gains de capital"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "Custom"
+msgstr "Personnaliser"
+
+msgid "None"
+msgstr "Aucun"
+
+msgid "From"
+msgstr "De"
+
+msgid "To"
+msgstr "À"
+
+msgid "Filter by Date"
+msgstr "Filtrer par date"
+
+msgid "&Summary"
+msgstr "&Récapitulatif"
+
+msgid "&Plot"
+msgstr "&Graphique"
+
+msgid "&Export"
+msgstr "&Exporter"
+
+msgid "Select date"
+msgstr "Sélectionnez une date"
+
+msgid "Enable fiat exchange rate with history."
+msgstr "Activer le taux de change fiat avec historique."
+
+msgid "Nothing to summarize."
+msgstr "Rien à résumer."
+
+msgid "Summary"
+msgstr "Récapitulatif"
+
+msgid "Begin"
+msgstr "Démarrer"
+
+msgid "End"
+msgstr "Fin"
+
+msgid "BTC balance"
+msgstr "Solde BTC"
+
+msgid "BTC Fiat price"
+msgstr "Prix du BTC en Fiat"
+
+msgid "Fiat balance"
+msgstr "Solde en monnaies fiduciaires"
+
+msgid "BTC incoming"
+msgstr "BTC entrant"
+
+msgid "Fiat incoming"
+msgstr "Monnaies fiduciaires entrantes"
+
+msgid "BTC outgoing"
+msgstr "BTC sortant"
+
+msgid "Fiat outgoing"
+msgstr "Monnaies fiduciaires sortantes"
+
+msgid "Cash flow"
+msgstr "Cash flow"
+
+msgid "Copy"
+msgstr "Copier"
+
+msgid "Remove"
+msgstr "Supprimer"
+
+msgid "Transaction ID"
+msgstr "ID de transaction"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "View Channel"
+msgstr "Afficher le salon"
+
+msgid "Increase fee"
+msgstr "Augmenter les frais"
+
+msgid "Child pays for parent"
+msgstr "L'enfant paie pour le parent"
+
+msgid "Cancel (double-spend)"
+msgstr "Annuler (double dépense)"
+
+msgid "Please confirm"
+msgstr "Veuillez confirmer"
+
+msgid "Export History"
+msgstr "Exporter l'historique"
+
+msgid "Select file to export your wallet transactions to"
+msgstr "Sélectionner un fichier vers lequel exporter les transactions de votre portefeuille"
+
+msgid "Electrum was unable to produce a transaction export."
+msgstr "Electrum n'a pas pu générer une exportation de la transaction."
+
+msgid "Unable to export history"
+msgstr "Impossible d'exporter l'historique"
+
+msgid "Your wallet history has been successfully exported."
+msgstr "Votre historique de portefeuille été exporté avec succès."
+
+msgid "Unknown"
+msgstr "Inconnu"
+
+msgid "Batch pay invoices"
+msgstr "Paiement des factures par lots"
+
+msgid "Delete invoices"
+msgstr "Supprimer les factures"
+
+msgid "Pay"
+msgstr "Payer"
+
+msgid "Retry"
+msgstr "Réessayer"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Connected to {} peers"
+msgstr "Connecté à {} pairs"
+
+msgid "Lightning Payment"
+msgstr "Paiement Lightning"
+
+msgid "Description:"
+msgstr "Description :"
+
+msgid "Block height"
+msgstr "Taille du bloc"
+
+msgid "History"
+msgstr "Historique"
+
+msgid "Send"
+msgstr "Envoyer"
+
+msgid "Receive"
+msgstr "Recevoir"
+
+msgid "&Addresses"
+msgstr "&Adresses"
+
+msgid "Co&ins"
+msgstr "Monna&ie"
+
+msgid "Con&tacts"
+msgstr "Con&tacts"
+
+msgid "Con&sole"
+msgstr "Con&sole"
+
+msgid "&Notes"
+msgstr "&Notes"
+
+msgid "Enable update check"
+msgstr "Activer les vérifications de mises à jour"
+
+msgid "For security reasons we advise that you always use the latest version of Electrum."
+msgstr "Pour des raisons de sécurité, nous vos recommandons de toujours utiliser la dernier version d'Electrum."
+
+msgid "Would you like to be notified when there is a newer version of Electrum available?"
+msgstr "Souhaitez-vous être notifié lorsqu'une nouvelle version d'Electrum sera disponible ?"
+
+msgid "Update to Electrum {} is available"
+msgstr "Une mise à jour pour Electrum {} est disponible"
+
+msgid "watching only"
+msgstr "spectateur"
+
+msgid "This wallet is watching-only."
+msgstr "Ce portefeuille est en lecture seule."
+
+msgid "This means you will not be able to spend Bitcoins with it."
+msgstr "Ceci signifie que vous ne pourrez pas l'utiliser pour dépenser des Bitcoins."
+
+msgid "Make sure you own the seed phrase or the private keys, before you request Bitcoins to be sent to this wallet."
+msgstr "Assurez-vous de posséder votre graine ou les clés privées avant de demander que vos Bitcoins soient envoyés vers ce portefeuille."
+
+msgid "Don't show this again."
+msgstr "Ne plus afficher ce message."
+
+msgid "Testnet"
+msgstr "Réseau de test"
+
+msgid "File Backup"
+msgstr "Sauvegarde du fichier"
+
+msgid "Backup directory"
+msgstr "Répertoire de sauvegarde"
+
+msgid "Channel backups can only be used to request your channels to be closed."
+msgstr "Les sauvegardes de canaux ne peuvent être utilisées que pour demander la fermeture de vos canaux."
+
+msgid "Backup not configured"
+msgstr "Sauvegarde non configurée"
+
+msgid "Electrum was unable to copy your wallet file to the specified location."
+msgstr "Electrum n'a pas pu copier le fichier de votre portefeuille à l'endroit spécifié."
+
+msgid "Unable to create backup"
+msgstr "Impossible de créer une sauvegarde"
+
+msgid "A copy of your wallet file was created in"
+msgstr "Une copie de votre portefeuille a été créée dans"
+
+msgid "Wallet backup created"
+msgstr "Sauvegarde du portefeuille créée"
+
+msgid "&File"
+msgstr "&Fichier"
+
+msgid "&Recently open"
+msgstr "&Récemment ouvert"
+
+msgid "&Open"
+msgstr "&Ouvrir"
+
+msgid "&New/Restore"
+msgstr "&Nouveau / restaurer"
+
+msgid "&Save backup"
+msgstr "Enregistrer la sauvegarde"
+
+msgid "&Quit"
+msgstr "&Quitter"
+
+msgid "&Wallet"
+msgstr "&Portefeuille"
+
+msgid "&Information"
+msgstr "&Information"
+
+msgid "&Password"
+msgstr "&Mot de passe"
+
+msgid "&Seed"
+msgstr "&Graine"
+
+msgid "&Private keys"
+msgstr "&Clés privées"
+
+msgid "&Sweep"
+msgstr "&Balayer"
+
+msgid "&Import"
+msgstr "&Importer"
+
+msgid "Import addresses"
+msgstr "Importer des adresses"
+
+msgid "&Labels"
+msgstr "&Libellés"
+
+msgid "Find"
+msgstr "Recherche"
+
+msgid "&View"
+msgstr "&Affichage"
+
+msgid "&Tools"
+msgstr "&Outils"
+
+msgid "Electrum preferences"
+msgstr "Préférences d'Electrum"
+
+msgid "&Network"
+msgstr "&Réseau"
+
+msgid "&Plugins"
+msgstr "&Plugins"
+
+msgid "&Sign/verify message"
+msgstr "&Signer / vérifier un message"
+
+msgid "&Encrypt/decrypt message"
+msgstr "&Chiffrer / déchiffrer un message"
+
+msgid "&Load transaction"
+msgstr "&Charger une transaction"
+
+msgid "&From file"
+msgstr "&Depuis un fichier"
+
+msgid "&From text"
+msgstr "&Depuis un texte"
+
+msgid "&From the blockchain"
+msgstr "&Depuis la blockchain"
+
+msgid "&From QR code"
+msgstr "&Depuis un QR code"
+
+msgid "&Help"
+msgstr "&Aide"
+
+msgid "&About"
+msgstr "&À propos"
+
+msgid "&Check for updates"
+msgstr "&Vérifier les mises à jour"
+
+msgid "&Official website"
+msgstr "&Site Web officiel"
+
+msgid "&Documentation"
+msgstr "&Documentation"
+
+msgid "&Bitcoin Paper"
+msgstr "&Journal  Bitcoin"
+
+msgid "&Report Bug"
+msgstr "&Signaler une erreur"
+
+msgid "&Donate to server"
+msgstr "&Faire une donation au serveur"
+
+msgid "No donation address for this server"
+msgstr "Pas d’adresse de donation pour ce serveur"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Electrum's focus is speed, with low resource usage and simplifying Bitcoin."
+msgstr "Electrum se veut être rapide, en utilisant peu de ressources, et en simplifiant le système Bitcoin."
+
+msgid "You do not need to perform regular backups, because your wallet can be recovered from a secret phrase that you can memorize or write on paper."
+msgstr "Vous n'avez pas besoin d'effectuer de sauvegarde régulière car votre portefeuille peut être récupéré depuis la phrase secrète que vous pouvez mémoriser ou écrire sur papier."
+
+msgid "Startup times are instant because it operates in conjunction with high-performance servers that handle the most complicated parts of the Bitcoin system."
+msgstr "Le temps de démarrage est quasi-nul grâce aux serveurs très performants, qui se chargent des parties les plus compliquées du système Bitcoin, avec lesquels il opère en conjonction."
+
+msgid "Uses icons from the Icons8 icon pack (icons8.com)."
+msgstr "Utilise des icônes du pack d'icônes Icons8 (icons8.com)."
+
+msgid "Please report any bugs as issues on github:<br/>"
+msgstr "Merci de rapporter toute erreur en tant que \"Issues\" sur GitHub :<br />"
+
+msgid "Before reporting a bug, upgrade to the most recent version of Electrum (latest release or git HEAD), and include the version number in your report."
+msgstr "Avant de signaler une erreur, veuillez effectuer une mise à niveau vers la version la plus récente d'Electrum (dernière version ou via git HEAD), et inclure le numéro de version dans votre rapport."
+
+msgid "Try to explain not only what the bug is, but how it occurs."
+msgstr "Essayez d'expliquer non seulement l'erreur mais comment elle se produit."
+
+msgid "Reporting Bugs"
+msgstr "Rapporter des erreurs"
+
+msgid "Offline"
+msgstr "Hors-ligne"
+
+msgid "Server is lagging ({} blocks)"
+msgstr "Le serveur est en retard ({} blocs)"
+
+msgid "Connected"
+msgstr "Connecté"
+
+msgid "Not connected"
+msgstr "Non connecté"
+
+msgid "proxy enabled"
+msgstr "proxy activé"
+
+msgid "tasks"
+msgstr "tâches"
+
+msgid "Lightning is disabled"
+msgstr "Lightning est désactivé"
+
+msgid "Payment failed"
+msgstr "Échec du paiement"
+
+msgid "You can't broadcast a transaction without a live network connection."
+msgstr "Vous ne pouvez pas transmettre une transaction sans une connexion réseau active."
+
+msgid "Signing transaction..."
+msgstr "Signature de la transaction en cours..."
+
+msgid "Could not open channel: {}"
+msgstr "Impossible d'ouvrir le canal : {}"
+
+msgid "Alternatively, you can save a backup of your wallet file from the File menu"
+msgstr "Vous pouvez également enregistrer une copie de sauvegarde du fichier de votre portefeuille à partir du menu Fichier"
+
+msgid "Channel established."
+msgstr "Canal établi."
+
+msgid "Do you want to remove {} from your wallet?"
+msgstr "Souhaitez-vous enlever {} de votre portefeuille ?"
+
+msgid "Invalid Address"
+msgstr "Adresse invalide"
+
+msgid "Remove {} from your list of contacts?"
+msgstr "Enlever {} de votre liste de contacts ?"
+
+msgid "Outputs"
+msgstr "Sorties"
+
+msgid "Expires"
+msgstr "Expire"
+
+msgid "Creation time"
+msgstr "Date de création"
+
+msgid "Expiration time"
+msgstr "Date d'expiration"
+
+msgid "Features"
+msgstr "Fonctionnalités"
+
+msgid "Password"
+msgstr "Mot de passe"
+
+msgid "Seed"
+msgstr "Graine"
+
+msgid "Reset"
+msgstr "Réinitialiser"
+
+msgid "Failed to update password"
+msgstr "Le mot de passe n'a pas pu être mis à jour"
+
+msgid "Password was updated successfully"
+msgstr "Le mot de passe a été mise à jour avec succès"
+
+msgid "Password is disabled, this wallet is not protected"
+msgstr "Le mot de passe est désactivé, ce portefeuille n'est pas protégé"
+
+msgid "Success"
+msgstr "Succès"
+
+msgid "Do you want to create your first channel?"
+msgstr "Souhaitez-vous créer votre première chaîne ?"
+
+msgid "New Contact"
+msgstr "Nouveau Contact"
+
+msgid "Delete wallet file?"
+msgstr "Supprimer le fichier portefeuille ?"
+
+msgid "If your wallet contains funds, make sure you have saved its seed."
+msgstr "Si votre portefeuille contient des fonds, assurez-vous que vous avez enregistré votre graine."
+
+msgid "Wallet removed: {}"
+msgstr "Portefeuille enlevé: {}"
+
+msgid "Wallet file not found: {}"
+msgstr "Fichier portefeuille non trouvé : {}"
+
+msgid "This wallet has no seed"
+msgstr "Ce portefeuille n'a pas de graine"
+
+msgid "QR code"
+msgstr "QR code"
+
+msgid "Script type"
+msgstr "Type de script"
+
+msgid "Signature verified"
+msgstr "Signature vérifiée"
+
+msgid "Wrong signature"
+msgstr "Mauvaise signature"
+
+msgid "Sign/verify Message"
+msgstr "Signer / vérifier un message"
+
+msgid "Signature"
+msgstr "Signature"
+
+msgid "Sign"
+msgstr "Signer"
+
+msgid "Verify"
+msgstr "Vérifier"
+
+msgid "Encrypt/decrypt Message"
+msgstr "Chiffrer / déchiffrer un message"
+
+msgid "Public key"
+msgstr "Clé publique"
+
+msgid "Encrypted"
+msgstr "Chiffré"
+
+msgid "Encrypt"
+msgstr "Chiffrer"
+
+msgid "Decrypt"
+msgstr "Déchiffrer"
+
+msgid "Electrum was unable to parse your transaction"
+msgstr "Electrum n'a pas pu analyser votre transaction."
+
+msgid "Select your transaction file"
+msgstr "Sélectionner votre fichier de transaction"
+
+msgid "Electrum was unable to open your transaction file"
+msgstr "Electrum n'a pas pu ouvrir votre fichier de transaction"
+
+msgid "Unable to read file or no transaction found"
+msgstr "Impossible de lire le fichier, ou aucune transaction n'a été trouvée"
+
+msgid "Input raw transaction"
+msgstr "Saisir une transaction brute"
+
+msgid "Transaction:"
+msgstr "Transaction :"
+
+msgid "Load transaction"
+msgstr "Charger une transaction"
+
+msgid "Channel Backup:"
+msgstr "Sauvegarde de la chaîne"
+
+msgid "Load backup"
+msgstr "Charger une sauvegarde"
+
+msgid "Lookup transaction"
+msgstr "Rechercher une transaction"
+
+msgid "Error getting transaction from network"
+msgstr "Erreur lors de la récupération de la transaction depuis le réseau"
+
+msgid "This is a watching-only wallet"
+msgstr "Ceci est un portefeuille spectateur."
+
+msgid "WARNING: This is a multi-signature wallet."
+msgstr "ATTENTION: Ceci est un portefeuille à signature multiples."
+
+msgid "It cannot be \"backed up\" by simply exporting these private keys."
+msgstr "Il ne peut pas être sauvegardé simplement en exportant ces clés privées."
+
+msgid "Private keys"
+msgstr "Clés privées"
+
+msgid "WARNING: ALL your private keys are secret."
+msgstr "ATTENTION : TOUTES vos clés privées sont secrètes."
+
+msgid "Exposing a single private key can compromise your entire wallet!"
+msgstr "Révéler une seule clé privée peut compromettre votre portefeuille entier !"
+
+msgid "In particular, DO NOT use 'redeem private key' services proposed by third parties."
+msgstr "En particulier, n'utilisez PAS les services d'échange de clés privées \"redeem private key\" offerts par des parties tierces."
+
+msgid "Select file to export your private keys to"
+msgstr "Sélectionner un fichier vers lequel exporter vos clés privées"
+
+msgid "Electrum was unable to produce a private key-export."
+msgstr "Electrum n'a pas pu générer une exportation de la clé privée."
+
+msgid "Unable to create csv"
+msgstr "Impossible de créer le CSV"
+
+msgid "Private keys exported."
+msgstr "Clés privées exportées."
+
+msgid "labels"
+msgstr "libellés"
+
+msgid "invoices"
+msgstr "factures"
+
+msgid "contacts"
+msgstr "contacts"
+
+msgid "Sweep private keys"
+msgstr "Balayer les clés privées"
+
+msgid "Sweep"
+msgstr "Balayer"
+
+msgid "The following addresses were added"
+msgstr "Les adresses suivantes ont été ajoutées"
+
+msgid "The following inputs could not be imported"
+msgstr "Les entrées suivantes n'ont pas pu être importées"
+
+msgid "Enter addresses"
+msgstr "Saisir une adresse"
+
+msgid "Import private keys"
+msgstr "Importer les clés privées"
+
+msgid "Enter private keys"
+msgstr "Saisir les clés privées"
+
+msgid "Please restart Electrum to activate the new GUI settings"
+msgstr "Veuillez redémarrer Electrum pour activer les nouveaux paramètres de l'interface graphique"
+
+msgid "Child Pays for Parent"
+msgstr "L'enfant paie pour le parent"
+
+msgid "A CPFP is a transaction that sends an unconfirmed output back to yourself, with a high fee. The goal is to have miners confirm the parent transaction in order to get the fee attached to the child transaction."
+msgstr "Un CPFP est une transaction qui vous renvoie une sortie non confirmée, avec des frais élevés. L'objectif est de faire confirmer par les mineurs la transaction mère afin d'obtenir les frais liés à la transaction secondaire."
+
+msgid "Total size"
+msgstr "Taille totale"
+
+msgid "Input amount"
+msgstr "Montant entrée"
+
+msgid "Output amount"
+msgstr "Montant de sortie"
+
+msgid "Total fee"
+msgstr "Total des frais"
+
+msgid "Transaction added to wallet history."
+msgstr "Transaction ajoutée à l'historique du portefeuille."
+
+msgid "Note: this is an offline transaction, if you want the network to see it, you need to broadcast it."
+msgstr "Remarque : ceci est une transaction hors ligne, si vous souhaitez que le réseau la voie vous devez la transmettre."
+
+msgid "Certificate mismatch"
+msgstr "Certificat non conforme"
+
+msgid "Electrum will now exit."
+msgstr "Electrum va maintenant se fermer."
+
+msgid "Expired"
+msgstr "Expiré"
+
+msgid "Server"
+msgstr "Serveur"
+
+msgid "Proxy"
+msgstr "Proxy"
+
+msgid "Height"
+msgstr "Hauteur"
+
+msgid "Use as server"
+msgstr "Utiliser comme serveur"
+
+msgid "Follow this branch"
+msgstr "Suivre cette branche"
+
+msgid "Connected nodes"
+msgstr "Nœuds connectés"
+
+msgid "Use proxy"
+msgstr "Utiliser le proxy"
+
+msgid "Proxy settings apply to all connections: with Electrum servers, but also with third-party services."
+msgstr "Les paramètres de proxy s'appliquent à toutes les connexions : avec les serveurs Electrum mais aussi avec les services tiers."
+
+msgid "This is the height of your local copy of the blockchain."
+msgstr "Ceci est la taille de la copie locale pour la chaîne de blocs."
+
+msgid "Blockchain"
+msgstr "Chaîne de blocs"
+
+msgid "Open Channel"
+msgstr "Canal ouvert"
+
+msgid "Choose a remote node and an amount to fund the channel."
+msgstr "Choisissez un nœud à distance et un montant pour financer le canal."
+
+msgid "Enter Remote Node ID or connection string or invoice"
+msgstr "Saisir l'ID du nœud distant ou la chaîne de connexion ou la facture"
+
+msgid "Max"
+msgstr "Max"
+
+msgid "Clear"
+msgstr "Effacer"
+
+msgid "Amount too low"
+msgstr "Montant trop faible"
+
+msgid "Choose a password to encrypt your wallet keys."
+msgstr "Veuillez choisir un mot de passe pour chiffrer les clés de votre portefeuille."
+
+msgid "Leave this field empty if you want to disable encryption."
+msgstr "Laissez ce champ vide si vous souhaitez désactiver le chiffrage."
+
+msgid "Enter Password"
+msgstr "Saisir le mot de passe"
+
+msgid "Change Password"
+msgstr "Modifier le mot de passe"
+
+msgid "Enter Passphrase"
+msgstr "Saisir la phrase secrète"
+
+msgid "Passphrase:"
+msgstr "Phrase secrète :"
+
+msgid "Confirm Passphrase:"
+msgstr "Confirmer la phrase secrète :"
+
+msgid "New Password:"
+msgstr "Nouveau mot de passe :"
+
+msgid "Password:"
+msgstr "Mot de passe :"
+
+msgid "Confirm Password:"
+msgstr "Confirmer le mot de passe :"
+
+msgid "Current Password:"
+msgstr "Mot de passe actuel :"
+
+msgid "Password Strength"
+msgstr "Robustesse du mot de passe"
+
+msgid "Your wallet is not protected."
+msgstr "Votre portefeuille n'est pas protégé."
+
+msgid "Use this dialog to add a password to your wallet."
+msgstr "Utilisez cette boîte de dialogue pour ajouter un mot de passe à votre portefeuille."
+
+msgid "Your bitcoins are password protected. However, your wallet file is not encrypted."
+msgstr "Vos Bitcoins sont protégés par un mot de passe, toutefois votre portefeuille n'est pas chiffré."
+
+msgid "Your wallet is password protected and encrypted."
+msgstr "Votre portefeuille est protégé par mot de passe et est chiffré."
+
+msgid "Use this dialog to change your password."
+msgstr "Utilisez cette boîte de dialogue pour modifier votre mot de passe."
+
+msgid "Your wallet file is NOT encrypted."
+msgstr "Votre portefeuille N'EST PAS chiffré."
+
+msgid "Please enter your password"
+msgstr "Veuillez saisir votre mot de passe"
+
+msgid "Requires"
+msgstr "Requiert"
+
+msgid "Upgrade"
+msgstr "Mettre à jour"
+
+msgid "Enable"
+msgstr "Activer"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Enabled"
+msgstr "Activer"
+
+msgid "Disabled"
+msgstr "Désactivé"
+
+msgid "Electrum Plugins"
+msgstr "Plugins d'Electrum"
+
+msgid "Help"
+msgstr "Aide"
+
+msgid "QR code saved to file"
+msgstr "Le QR code a été enregistré dans un fichier"
+
+msgid "QR code copied to clipboard"
+msgstr "QR code enregistré dans le presse-papiers"
+
+msgid "Text copied to clipboard"
+msgstr "Texte copié dans le presse-papiers"
+
+msgid "Copy Image"
+msgstr "Copier l'image"
+
+msgid "Copy Text"
+msgstr "Copier le texte"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "&Flip horizontally"
+msgstr "&Retourner horizontalement"
+
+msgid "&Close"
+msgstr "&Fermer"
+
+msgid "Cannot start QR scanner, no usable camera found."
+msgstr "Impossible de lancer le scanner QR, aucune caméra utilisable trouvée."
+
+msgid "Show as QR code"
+msgstr "Afficher comme code QR"
+
+msgid "Payment Request"
+msgstr "Demande de paiement"
+
+msgid "Method"
+msgstr "Méthode"
+
+msgid "Current fee"
+msgstr "Frais actuels"
+
+msgid "Increase your transaction's fee to improve its position in mempool."
+msgstr "Augmentez vos frais de transaction pour améliorer votre position dans le mempool."
+
+msgid "Bump Fee"
+msgstr "Frais supplémentaires"
+
+msgid "Cancel an unconfirmed transaction by replacing it with a higher-fee transaction that spends back to your wallet."
+msgstr "Annulez une transaction non confirmée en la remplaçant par une transaction avec des frais plus élevés dont le montant initial sera reversé à votre porte-monnaie."
+
+msgid "Cancel transaction"
+msgstr "Annuler la transaction"
+
+msgid "Requested amount"
+msgstr "Montant demandé"
+
+msgid "Expiry"
+msgstr "Expiration"
+
+msgid "Requests"
+msgstr "Requêtes"
+
+msgid "Delete expired requests"
+msgstr "Supprimer les demandes expirées"
+
+msgid "This information is seen by the recipient if you send them a signed payment request."
+msgstr "Ces informations sont visibles par le destinataire si vous lui envoyez un ordre de paiement signé."
+
+msgid "The bitcoin address never expires and will always be part of this electrum wallet."
+msgstr "L'adresse Bitcoin n'expire jamais et fera toujours partie de ce portefeuille Electrum."
+
+msgid "Bitcoin URI"
+msgstr "Bitcoin URI"
+
+msgid "Amount too small to be received onchain"
+msgstr "Montant trop faible pour être reçu par la chaîne"
+
+msgid "Error adding payment request"
+msgstr "Erreur lors de l'ajout de la requête de paiement"
+
+msgid "No more addresses in your wallet."
+msgstr "Plus aucune adresse dans votre portefeuille."
+
+msgid "You are using a non-deterministic wallet, which cannot create new addresses."
+msgstr "Vous utiliser une portefeuille non-déterministique qui ne peut pas créer de nouvelles adresses."
+
+msgid "If you want to create new addresses, use a deterministic wallet instead."
+msgstr "Si vous souhaitez créer de nouvelles adresses, utilisez plutôt un portefeuille déterministe."
+
+msgid "Creating a new payment request will reuse one of your addresses and overwrite an existing request. Continue anyway?"
+msgstr "La création d'une nouvelle demande de paiement réutilisera l'une de vos adresses et remplacera une demande existante. Continuer quand même ?"
+
+msgid ""
+"Warning: The next address will not be recovered automatically if you restore your wallet from seed; you may need to add it manually.\n"
+"\n"
+"This occurs because you have too many unused addresses in your wallet. To avoid this situation, use the existing addresses first.\n"
+"\n"
+"Create anyway?"
+msgstr ""
+"Attention : La prochaine adresse ne pourra pas être automatiquement récupérée si vous restaurez votre portefeuille à partir de la graine; vous pourriez devoir l'ajouter manuellement.\n"
+"\n"
+"Cela se produit car vous avez trop d'adresses inutilisées dans votre portefeuille. Pour éviter cette situation, utilisez d'abord les adresses existantes.\n"
+"\n"
+"Créer quand même ?"
+
+msgid "Delete requests"
+msgstr "Supprimer les requêtes"
+
+msgid "You have multiple consecutive whitespaces or leading/trailing whitespaces in your passphrase."
+msgstr "Vous avez plusieurs espaces blancs consécutifs ou des espaces au début ou à la fin dans votre phrase secrète."
+
+msgid "This is discouraged."
+msgstr "Ceci est découragé."
+
+msgid "Due to a bug, old versions of Electrum will NOT be creating the same wallet as newer versions or other software."
+msgstr "En raison d'un bug, les anciennes version d'Electrum NE créeront PAS le même portefeuille que les nouvelles versions ou d'autres logiciels."
+
+msgid "Please save these {0} words on paper (order is important). "
+msgstr "Veuillez conserver ces {0} mots sur papier (ordre important). "
+
+msgid "This seed will allow you to recover your wallet in case of computer failure."
+msgstr "Cette graine vous permettra de restaurer votre portefeuille en cas d'une défaillance de votre ordinateur."
+
+msgid "WARNING"
+msgstr "ATTENTION"
+
+msgid "Never disclose your seed."
+msgstr "Ne divulguez jamais votre graine."
+
+msgid "Never type it on a website."
+msgstr "Ne la tapez jamais sur un site web."
+
+msgid "Do not store it electronically."
+msgstr "Ne la stockez pas électroniquement."
+
+msgid "BIP39 seed"
+msgstr "Graine BIP39"
+
+msgid "Options"
+msgstr "Options"
+
+msgid "Your seed extension is"
+msgstr "Votre extension de graine est"
+
+msgid "Extend this seed with custom words"
+msgstr "Étendre la graine avec des mots personnalisés"
+
+msgid "BIP39 seeds can be imported in Electrum, so that users can access funds locked in other wallets."
+msgstr "Des graines BIP39 peuvent être importées dans Electrum, de cette façon les utilisateurs peuvent avoir accès aux fonds bloqués dans autres portefeuilles."
+
+msgid "However, we do not generate BIP39 seeds, because they do not meet our safety standard."
+msgstr "Toutefois nous ne générons pas de graine BIP39 car elle ne satisfont pas nos standard de sécurité."
+
+msgid "BIP39 seeds do not include a version number, which compromises compatibility with future software."
+msgstr "Les graines BIP39 n'incluent pas de numéro de version ce qui compromet la compatibilité avec les futurs logiciels."
+
+msgid "We do not guarantee that BIP39 imports will always be supported in Electrum."
+msgstr "Nous ne garantissons pas que l'import BIP 39 sera toujours pris en charge par Electrum."
+
+msgid "Valid."
+msgstr "Valide."
+
+msgid "Seed Type"
+msgstr "Type de graine"
+
+msgid "Wallet with two-factor authentication"
+msgstr "Portefeuille avec authentification à deux facteurs"
+
+msgid "Standard wallet"
+msgstr "Portefeuille standard"
+
+msgid "Your wallet generation seed is:"
+msgstr "La graine de génération de votre portefeuille est :"
+
+msgid "Recipient of the funds."
+msgstr "Destinataire des fonds."
+
+msgid "- a Bitcoin address or BIP21 URI"
+msgstr "- une adresse Bitcoin ou URI BIP21"
+
+msgid "Format: address, amount"
+msgstr "Format : adresse, montant"
+
+msgid "Description of the transaction (not mandatory)."
+msgstr "Description de la transaction (facultatif)."
+
+msgid "The description is not sent to the recipient of the funds. It is stored in your wallet file, and displayed in the 'History' tab."
+msgstr "La description n'a pas été envoyée au destinataire des fonds. Elle est stockée dans votre portefeuille et affichée dans l'onglet 'Historique'."
+
+msgid "Note that if you have frozen some of your addresses, the available funds will be lower than your total balance."
+msgstr "Remarquez que si vous avez bloqué certaines de vos adresses, les fonds disponibles seront inférieurs à votre balance totale."
+
+msgid "Keyboard shortcut: type \"!\" to send all your coins."
+msgstr "Raccourci clavier : entrez \"!\" pour envoyer toute votre monnaie."
+
+msgid "Invoices"
+msgstr "Factures"
+
+msgid "&Pay to many"
+msgstr "&Payer à plusieurs personnes"
+
+msgid "2fa fee: {} (for the next batch of transactions)"
+msgstr "Frais 2FA : {} (pour le prochain lot de transactions)"
+
+msgid "Amount must be between {} and {} sat."
+msgstr "Le montant doit être compris entre {} et {} sat."
+
+msgid "No amount"
+msgstr "Aucun montant"
+
+msgid "No outputs"
+msgstr "Aucune sortie"
+
+msgid "Bitcoin Address is None"
+msgstr "Aucune adresse Bitcoin"
+
+msgid "Invalid Amount"
+msgstr "Montant invalide"
+
+msgid "Invalid Lines found:"
+msgstr "Lignes invalides trouvées :"
+
+msgid "Do you wish to continue?"
+msgstr "Souhaitez-vous continuer ?"
+
+msgid "Payment request has expired"
+msgstr "La demande de paiement a expirée"
+
+msgid "Payment sent."
+msgstr "Paiement envoyé."
+
+msgid "Broadcasting transaction..."
+msgstr "Diffusion de la transaction en cours..."
+
+msgid "Enter a list of outputs in the 'Pay to' field."
+msgstr "Saisir une liste de destinataire dans le champ 'Payer à'."
+
+msgid "One output per line."
+msgstr "Une sortie par ligne."
+
+msgid "You may load a CSV file using the file icon."
+msgstr "Vous pouvez charger un fichier CSV en utilisant l'icône de fichier."
+
+msgid "Are you sure you want to disable trampoline?"
+msgstr "Êtes-vous sûr de vouloir désactiver trampoline ?"
+
+msgid "Base unit of your wallet."
+msgstr "Unité de base de votre portefeuille."
+
+msgid "This setting affects the Send tab, and all balance related fields."
+msgstr "Ce paramètre affecte l'onglet Envoyer et tous les champs relatifs à la balance."
+
+msgid "Base unit"
+msgstr "Unité de base"
+
+msgid "Custom URL"
+msgstr "URL personnalisée"
+
+msgid "Fiat currency"
+msgstr "Monnaie fiduciaire"
+
+msgid "Source"
+msgstr "Source"
+
+msgid "Appearance"
+msgstr "Thème"
+
+msgid "Misc"
+msgstr "Divers"
+
+msgid "Fee"
+msgstr "Frais"
+
+msgid "Change Address"
+msgstr "Changement d'adresse"
+
+msgid "Wallet change address"
+msgstr "Adresse de monnaie du portefeuille"
+
+msgid "TrustedCoin (2FA) fee for the next batch of transactions"
+msgstr "Frais TrustedCoin (2FA) pour le prochain regroupement de transactions"
+
+msgid "Inputs"
+msgstr "Entrées"
+
+msgid "Click to open, right-click for menu"
+msgstr "Cliquer pour ouvrir, cliquer avec le bouton droit pour accéder au menu"
+
+msgid "Coinbase Input"
+msgstr "Entrée Coinbase"
+
+msgid "Address Details"
+msgstr "Détails de l'adresse"
+
+msgid "Copy Address"
+msgstr "Copier l'adresse"
+
+msgid "Copy Amount"
+msgstr "Copier le montant "
+
+msgid "Electrum was unable to deserialize the transaction:"
+msgstr "Electrum a été incapable de désérialiser la transaction :"
+
+msgid "Transaction ID:"
+msgstr "ID de transaction :"
+
+msgid "Broadcast"
+msgstr "Diffuser"
+
+msgid "Add to History"
+msgstr "Ajouter à l'historique"
+
+msgid "Share"
+msgstr "Partager"
+
+msgid "Combine"
+msgstr "Combiner"
+
+msgid "Adding info to tx, from network..."
+msgstr "Ajout d'informations à la transaction, à partir du réseau"
+
+msgid "This transaction is not saved. Close anyway?"
+msgstr "Cette transaction n'est pas enregistrée. Fermer quand même ?"
+
+msgid "Copy to clipboard"
+msgstr "Copier dans le presse-papiers"
+
+msgid "Transaction"
+msgstr "Transaction"
+
+msgid "Failed to display QR code."
+msgstr "Échec lors de l'affichage du QR code."
+
+msgid "Transaction is too large in size."
+msgstr "La transaction est trop grande en taille."
+
+msgid "Transaction exported successfully"
+msgstr "La transaction a été exportée avec succès"
+
+msgid "Date: {}"
+msgstr "Date : {}"
+
+msgid "True"
+msgstr "Vrai"
+
+msgid "False"
+msgstr "Faux"
+
+msgid "At block height: {}"
+msgstr "À la hauteur du bloc : {}"
+
+msgid "Transaction unrelated to your wallet"
+msgstr "Transaction sans rapport avec votre portefeuille"
+
+msgid "unknown"
+msgstr "inconnu"
+
+msgid "Add transaction to history, without broadcasting it"
+msgstr "Ajouter une transaction à l'historique, sans la diffuser"
+
+msgid "Update Check"
+msgstr "Vérification de mises à jour"
+
+msgid "Current version: {}"
+msgstr "Version actuelle : {}"
+
+msgid "Latest version: {}"
+msgstr "Dernière version : {}"
+
+msgid "Update check failed"
+msgstr "Échec de la vérification de mises à jour"
+
+msgid "Sorry, but we were unable to check for updates. Please try again later."
+msgstr "Désolé, mais nous avons pas réussi à vérifier les mises à jour. Veuillez réessayer plus tard."
+
+msgid "There is a new update available"
+msgstr "Il y a une nouvelle mise à jour disponible"
+
+msgid "You can download the new version from {}."
+msgstr "Vous pouvez télécharger la nouvelle version depuis {}."
+
+msgid "Already up to date"
+msgstr "Déjà mis à jour"
+
+msgid "You are already on the latest version of Electrum."
+msgstr "Vous avez déjà la version la plus récente d'Electrum."
+
+msgid "Checking for updates..."
+msgstr "Vérification des mises à jours..."
+
+msgid "Please wait while Electrum checks for available updates."
+msgstr "Veuillez attendre pendant qu'Electrum vérifie la disponibilité des mises à jour."
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Copy and Close"
+msgstr "Copier et fermer"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Critical Error"
+msgstr "Erreur critique"
+
+msgid "Information"
+msgstr "Information"
+
+msgid "Question"
+msgstr "Question"
+
+msgid "Please wait"
+msgstr "Veuillez patienter"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "CSV"
+msgstr "CSV"
+
+msgid "json"
+msgstr "json"
+
+msgid "File"
+msgstr "Fichier"
+
+msgid "Error opening file"
+msgstr "Erreur lors de l'ouverture du fichier"
+
+msgid "Paste from clipboard"
+msgstr "Coller depuis le presse-papier"
+
+msgid "Read file"
+msgstr "Lire le fichier"
+
+msgid "Other options"
+msgstr "Autres options"
+
+msgid "Open {} file"
+msgstr "Ouvrir le fichier {}"
+
+msgid "Your {} were successfully imported"
+msgstr "Vos {} on été importés avec succès"
+
+msgid "Select file to save your {}"
+msgstr "Sélectionnez le fichier pour enregistrer votre {}"
+
+msgid "Your {0} were exported to '{1}'"
+msgstr "Vos {0} ont été exportés vers '{1}'"
+
+msgid "Coin Privacy Analysis"
+msgstr "Analyse de la confidentialité de la monnaie"
+
+msgid "Direct parent"
+msgstr "Parent direct"
+
+msgid "Address reuse"
+msgstr "Réutilisation de l'adresse"
+
+msgid "Output point"
+msgstr "Point de sortie"
+
+msgid "Coin control"
+msgstr "Contrôle de la monnaie"
+
+msgid "Coin control active"
+msgstr "Contrôle de la monnaie actif"
+
+msgid "Coin selected to be spent"
+msgstr "Monnaie sélectionnée pour être dépensée"
+
+msgid "Address is frozen"
+msgstr "L'adresse est gelée"
+
+msgid "Freeze Coin"
+msgstr "Geler la pièce de monnaie"
+
+msgid "Freeze Address"
+msgstr "Geler l'adresse"
+
+msgid "Freeze Coins"
+msgstr "Geler les pièces de monnaie"
+
+msgid "Freeze Addresses"
+msgstr "Geler les adresses"
+
+msgid "Wallet Information"
+msgstr "Information du portefeuille"
+
+msgid "watching-only"
+msgstr "spectateur"
+
+msgid "Wallet name"
+msgstr "Nom du portefeuille"
+
+msgid "File created"
+msgstr "Fichier créé"
+
+msgid "Wallet type"
+msgstr "Type de portefeuille"
+
+msgid "Seed available"
+msgstr "Graine disponible"
+
+msgid "Keystore type"
+msgstr "Type de magasin de clés"
+
+msgid "No keystore"
+msgstr "Pas de magasin de clés"
+
+msgid "Master Public Key"
+msgstr "Clé publique maîtresse"
+
+msgid "Cosigner"
+msgstr "Cosignataire"
+
+msgid "Keystore"
+msgstr "Magasin de clés"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "WIF keys are typed in Electrum, based on script type."
+msgstr "Les touches WIF sont tapées dans Electrum, en fonction du type de script."
+
+msgid "A few examples"
+msgstr "Quelques exemples"
+
+msgid "Set wallet file encryption."
+msgstr "Définir l'encryptage de fichier portefeuille."
+
+msgid "Your wallet file does not contain secrets, mostly just metadata. "
+msgstr "Votre fichier de portefeuille ne contient pas de secrets, juste principalement des métadonnées. "
+
+msgid "It also contains your master public key that allows watching your addresses."
+msgstr "Il contient également votre clé publique maîtresse qui permet de surveiller vos adresses."
+
+msgid ""
+"The wallet '{}' contains multiple accounts, which are no longer supported since Electrum 2.7.\n"
+"\n"
+"Do you want to split your wallet into multiple files?"
+msgstr ""
+"Le portefeuille '{}' contient plusieurs comptes qui ne sont plus pris en charges depuis Electrum 2.7.\n"
+"\n"
+"Souhaitez-vous séparer votre portefeuille en plusieurs fichiers ?"
+
+msgid "Your accounts have been moved to"
+msgstr "Vos comptes ont été déplacés vers"
+
+msgid "Do you want to delete the old file"
+msgstr "Souhaitez-vous supprimer l'ancien fichier"
+
+msgid "The file was removed"
+msgstr "Le fichier a été supprimé"
+
+msgid "Electrum wallet"
+msgstr "Portefeuille Electrum"
+
+msgid "Wallet"
+msgstr "Portefeuille"
+
+msgid "Choose..."
+msgstr "Choisir..."
+
+msgid "Cannot read file"
+msgstr "Impossible de lire le fichier"
+
+msgid "This file does not exist."
+msgstr "Ce fichier n'existe pas."
+
+msgid "Press 'Next' to create this wallet, or choose another file."
+msgstr "Appuyez sur 'Suivant' pour créer ce portefeuille, ou choisissez un autre fichier."
+
+msgid "This file is encrypted with a password."
+msgstr "Ce fichier est chiffré avec un mot de passe."
+
+msgid "This file is encrypted using a hardware device."
+msgstr "Ce fichier est chiffré à l'aide d'un périphérique matériel."
+
+msgid "Press 'Next' to choose device to decrypt."
+msgstr "Appuyez sur 'Suivant' pour choisir le périphérique à déchiffrer."
+
+msgid "This file is already open in memory."
+msgstr "Ce fichier est déjà ouvert en mémoire."
+
+msgid "Create new wallet"
+msgstr "Créer un nouveau portefeuille"
+
+msgid "What kind of wallet do you want to create?"
+msgstr "Quel type de portefeuille voulez-vous créer ?"
+
+msgid "Multi-signature wallet"
+msgstr "Portefeuille multi-signatures"
+
+msgid "Import Bitcoin addresses or private keys"
+msgstr "Importer des adresses Bitcoin ou clés privées"
+
+msgid "Do you want to create a new seed, or to restore a wallet using an existing seed?"
+msgstr "Souhaitez-vous créer une nouvelle graine ou restaurer un portefeuille en utilisant une graine existante ?"
+
+msgid "Create a new seed"
+msgstr "Créer une nouvelle graine"
+
+msgid "I already have a seed"
+msgstr "Je possède déjà une graine"
+
+msgid "Use a master key"
+msgstr "Utiliser une clé principale"
+
+msgid "Use a hardware device"
+msgstr "Utiliser un périphérique matériel"
+
+msgid "Confirm Seed"
+msgstr "Confirmer la graine"
+
+msgid "Your seed is important!"
+msgstr "Votre graine est importante !"
+
+msgid "If you lose your seed, your money will be permanently lost."
+msgstr "Si vous perdez votre graine, votre argent sera définitivement perdu."
+
+msgid "To make sure that you have properly saved your seed, please retype it here."
+msgstr "Pour s'assurer que vous avez bien sauvegardé votre graine, merci de la réécrire ici."
+
+msgid "You may extend your seed with custom words."
+msgstr "Vous pouvez rallonger votre graine avec des mots personnalisés."
+
+msgid "Your seed extension must be saved together with your seed."
+msgstr "Votre extension de graine doit être enregistrée ensemble avec votre graine."
+
+msgid "Note that this is NOT your encryption password."
+msgstr "Notez que ceci N'EST PAS votre mot de passe de chiffrage."
+
+msgid "If you do not know what this is, leave this field empty."
+msgstr "Si vous ne savez pas ce qu'est ceci, laissez ce champ vide."
+
+msgid "Confirm Seed Extension"
+msgstr "Veuillez confirmer l'extension de la graine"
+
+msgid "Please type it here."
+msgstr "Veuiller l'entrer ici."
+
+msgid "Enter Seed"
+msgstr "Saisir la graine"
+
+msgid "Please enter your seed phrase in order to restore your wallet."
+msgstr "Veuillez saisir votre graine pour restaurer votre portefeuille."
+
+msgid "Script type and Derivation path"
+msgstr "Type de script et Chemin de dérivation"
+
+msgid "Choose the type of addresses in your wallet."
+msgstr "Sélectionnez le type d'adresses de votre portefeuille."
+
+msgid "You can override the suggested derivation path."
+msgstr "Vous pouvez outrepasser le chemin de dérivation suggéré."
+
+msgid "If you are not sure what this is, leave this field unchanged."
+msgstr "Si vous n'êtes pas sûr de ce que c'est, laisser ce champ tel quel."
+
+msgid "Detect Existing Accounts"
+msgstr "Détecter les comptes existants"
+
+msgid "Or"
+msgstr "Ou"
+
+msgid "Add a cosigner to your multi-sig wallet"
+msgstr "Ajouter un cosignataire à votre portefeuille multi-signature."
+
+msgid "Enter cosigner key"
+msgstr "Entrer une clé de cosignataire"
+
+msgid "Enter cosigner seed"
+msgstr "Saisir la graine du cosignataire"
+
+msgid "Cosign with hardware device"
+msgstr "Cosigner avec un périphérique matériel"
+
+msgid "Add Cosigner {}"
+msgstr "Ajouter un cosignataire {}"
+
+msgid "Create keystore from a master key"
+msgstr "Créer un magasin de clés depuis une clé maîtresse"
+
+msgid "To create a watching-only wallet, please enter your master public key (xpub/ypub/zpub)."
+msgstr "Pour créer un portefeuille spectateur, veuillez entrer une clé publique maîtresse (xpub/ypub/zpub)."
+
+msgid "To create a spending wallet, please enter a master private key (xprv/yprv/zprv)."
+msgstr "Pour créer un portefeuille de dépenses, veuillez entrer une clé privée maîtresse (xprv/yprv/zprv)."
+
+msgid "Please enter the master public key (xpub) of your cosigner."
+msgstr "Veuillez enter la clé publique maîtresse (xpub) de votre cosignataire."
+
+msgid "Enter their master private key (xprv) if you want to be able to sign for them."
+msgstr "Entrez leur clé privée maîtresses (xprv) si vous souhaitez pouvoir signer pour elles."
+
+msgid "Multi-Signature Wallet"
+msgstr "Portefeuille multi-signatures"
+
+msgid "Require {0} signatures"
+msgstr "Exiger {0} signatures"
+
+msgid "From {0} cosigners"
+msgstr "De {0} cosignataires"
+
+msgid "Choose the number of signatures needed to unlock funds in your wallet:"
+msgstr "Choisissez le nombre de signatures nécessaires pour débloquer les fonds dans votre portefeuille :"
+
+msgid "Enter a list of Bitcoin addresses (this will create a watching-only wallet), or a list of private keys."
+msgstr "Entrer une liste d'adresses Bitcoin (cela créera un portefeuille spectateur) ou une liste de clés privées."
+
+msgid "initialized"
+msgstr "initialisé"
+
+msgid "wiped"
+msgstr "effacé(s)"
+
+msgid "An unnamed {}"
+msgstr "Un {} sans nom"
+
+msgid "Select a device"
+msgstr "Sélectionnez un appareil"
+
+msgid "Error scanning devices"
+msgstr "Erreur lors de la recherche d'appareils"
+
+msgid "You might have an incompatible library."
+msgstr "Vous avez peut-être une bibliothèque incompatible."
+
+msgid "No exceptions encountered."
+msgstr "Aucune exception n'a été rencontré."
+
+msgid "No hardware device detected."
+msgstr "Aucun périphérique matériel détecté."
+
+msgid "If your device is not detected on Windows, go to \"Settings\", \"Devices\", \"Connected devices\", and do \"Remove device\". Then, plug your device again."
+msgstr "Si votre appareil n'est pas détecté sur Windows, rendez-vous dans \"Paramètres\", \"Périphériques\", \"Périphériques connectés\" et sélectionnez \"Retirer le périphérique\". Ensuite connecter votre appareil à nouveau."
+
+msgid "On Linux, you might have to add a new permission to your udev rules."
+msgstr "Sur Linux, vous pouvez avoir à ajouter une nouvelle permission à vos règles udev."
+
+msgid "Debug message"
+msgstr "Message de débogage"
+
+msgid "Finish"
+msgstr "Terminer"
+
+msgid "Back"
+msgstr "Retour"
+
+msgid "[h] - displays this help text"
+msgstr "[h] - affiche ce texte d'aide"
+
+msgid "[i] - display transaction history"
+msgstr "[i] - afficher l'historique de transactions"
+
+msgid "[o] - enter payment order"
+msgstr "[o] - entrer un ordre de paiement"
+
+msgid "[p] - print stored payment order"
+msgstr "[p] - imprimer un ordre de paiement stocké"
+
+msgid "[s] - send stored payment order"
+msgstr "[s] - envoyer un ordre de paiement stocké"
+
+msgid "[r] - show own receipt addresses"
+msgstr "[r] - montrer les propre adresses de reçus"
+
+msgid "[c] - display contacts"
+msgstr "[c] - afficher contacts"
+
+msgid "[b] - print server banner"
+msgstr "[b] - bannière de serveur d'impression"
+
+msgid "[q] - quit"
+msgstr "[q] - quitter"
+
+msgid "Invalid Bitcoin address"
+msgstr "Adresse Bitcoin invalide"
+
+msgid "Invalid Fee"
+msgstr "Frais invalides"
+
+msgid "Addresses"
+msgstr "Adresses"
+
+msgid "Coins"
+msgstr "Pièces"
+
+msgid "Contacts"
+msgstr "Contacts"
+
+msgid "Banner"
+msgstr "Bannière"
+
+msgid "Clipboard"
+msgstr "Presse-papier"
+
+msgid "Quit"
+msgstr "Quitter"
+
+msgid "[Clear]"
+msgstr "[Effacer]"
+
+msgid "Could not parse clipboard text"
+msgstr "Impossible d'analyser le texte du presse-papiers"
+
+msgid "Invalid Bitcoin Address"
+msgstr "Adresse Bitcoin invalide"
+
+msgid "Address not in wallet."
+msgstr "L'adresse n'est pas dans le portefeuille."
+
+msgid "Missing libraries for {}."
+msgstr "Bibliothèques manquantes pour {}."
+
+msgid "Library version for '{}' is incompatible."
+msgstr "La version de bibliothèque pour '{}' est incompatible."
+
+msgid "Make sure you install it with python3"
+msgstr "Assurez-vous que vous l'installez avec python3"
+
+msgid "Only OP_RETURN scripts, with one constant push, are supported."
+msgstr "Seuls les scripts OP_RETURN, avec push d'une constante, sont pris en charge."
+
+msgid "Amount for OP_RETURN output must be zero."
+msgstr "Le montant pour la sortie OP_RETURN doit être zéro."
+
+msgid "The firmware of your hardware device is too old. If possible, you should upgrade it. You can ignore this error and try to continue, however things are likely to break."
+msgstr "Le firmware de votre ordinateur est trop ancien. Si possible, vous devriez le mettre à jour. Vous pouvez ignorer cette erreur et essayer de continuer, cependant il est probable que des problèmes surviennent."
+
+msgid "Ignore and continue?"
+msgstr "Ignorer et continuer ?"
+
+msgid "Please check your {} device"
+msgstr "Veuillez vérifier les indications sur votre appareil {}"
+
+msgid "Outdated device firmware"
+msgstr "Firmware de l'appareil obsolète"
+
+msgid "Default"
+msgstr "Défaut"
+
+msgid "Network request timed out."
+msgstr "La requête réseau a expiré."
+
+msgid "The server returned an unexpected transaction ID when broadcasting the transaction."
+msgstr "Le serveur a retournée un ID de transaction inattendu lors de la transmission de la transaction."
+
+msgid "Consider trying to connect to a different server, or updating Electrum."
+msgstr "Essayez de vous connecter à un serveur différent ou mettez à jour Electrum."
+
+msgid "The server returned an error when broadcasting the transaction."
+msgstr "Le serveur a retourné une erreur lors de la transmission de la transaction."
+
+msgid "Unknown error when broadcasting the transaction."
+msgstr "Erreur inconnue lors de la transmission de la transaction."
+
+msgid "Server returned unexpected transaction ID."
+msgstr "Serveur a retourné un ID de transaction inattendu."
+
+msgid "Transaction uses non-standard version."
+msgstr "La transaction utilise une version non-standard."
+
+msgid "The transaction was rejected because it is too large (in bytes)."
+msgstr "La transaction a été rejetée car elle est trop grande (en octets)."
+
+msgid "The transaction was rejected because it contains multiple OP_RETURN outputs."
+msgstr "La transaction a été rejetée car elle contient de multiples sortie OP_RETURN."
+
+msgid "Unknown error"
+msgstr "Erreur inconnue"
+
+msgid "Paid"
+msgstr "Payé"
+
+msgid "In progress"
+msgstr "En cours"
+
+msgid "Broadcasting"
+msgstr "Diffusion"
+
+msgid "Broadcast successfully"
+msgstr "Diffusion réussie"
+
+msgid "Failed"
+msgstr "Echoué"
+
+msgid "Computing route..."
+msgstr "Itinéraire de calcul..."
+
+msgid "Never"
+msgstr "Jamais"
+
+msgid "10 minutes"
+msgstr "10 minutes"
+
+msgid "1 hour"
+msgstr "1 heure"
+
+msgid "1 day"
+msgstr "1 jour"
+
+msgid "1 week"
+msgstr "1 semaine"
+
+msgid "Destination node"
+msgstr "Nœud de destination"
+
+msgid "No path found"
+msgstr "Aucun chemin trouvé"
+
+msgid "Address unknown for node:"
+msgstr "Adresse inconnue pour le nœud :"
+
+msgid "Don't know any addresses for node:"
+msgstr "Je ne connais pas d'adresse pour le nœud :"
+
+msgid "Forwarding"
+msgstr "Transfert"
+
+msgid "Open channel"
+msgstr "Canal ouvert"
+
+msgid "Close channel"
+msgstr "Fermer le canal"
+
+msgid "A payment was already initiated for this invoice"
+msgstr "Un paiement a déjà été initié pour cette facture"
+
+msgid "A previous attempt to pay this invoice did not clear"
+msgstr "Une précédente tentative de paiement pour cette facture n'a pas abouti."
+
+msgid "Missing amount"
+msgstr "Montant manquant"
+
+msgid "The server returned an error."
+msgstr "Le serveur a renvoyé une erreur."
+
+msgid "Disconnected"
+msgstr "Déconnecté"
+
+msgid "Connecting"
+msgstr "Connexion en cours"
+
+msgid "Connected to {0} nodes."
+msgstr "Connecté à {0} nœud."
+
+msgid "Connected to {0} node."
+msgstr "Connecté à {0} nœud."
+
+msgid "Nothing to plot."
+msgstr "Rien à tracer."
+
+msgid "A library is probably missing."
+msgstr "Une bibliothèque est probablement manquante."
+
+msgid ""
+"Electrum cannot pair with your {}.\n"
+"\n"
+"Before you request bitcoins to be sent to addresses in this wallet, ensure you can pair with your device, or that you have its seed (and passphrase, if any).  Otherwise all bitcoins you receive will be unspendable."
+msgstr ""
+"Electrum ne peut pas s'apparier avec votre {}.\n"
+"\n"
+"Avant que vous ne demandiez l'envoi de bitcoins à des adresses dans ce portefeuille, assurez-vous que vous pouvez vous apparier avec votre appareil ou que vous avez sa graine (et sa phrase secrète, le cas échéant). Sinon tous les bitcoins que vous recevrez seront non-dépensables."
+
+msgid "Please insert your {}"
+msgstr "Veuillez insérer votre {}"
+
+msgid "Verify the cable is connected and that no other application is using it."
+msgstr "Vérifiez que le câble est connecté et qu'aucune autre application ne l'utilise."
+
+msgid "Try to connect again?"
+msgstr "Essayer de vous connecter à nouveau ?"
+
+msgid "Could not automatically pair with device for given keystore."
+msgstr "Impossible d'appairer automatiquement l'appareil avec la keystore donner"
+
+msgid "Please select which {} device to use:"
+msgstr "Veuillez sélectionner l'appareil {} à utliser :"
+
+msgid "Audio Modem Settings"
+msgstr "Paramètres du modem audio"
+
+msgid "Bit rate [kbps]: "
+msgstr "Bitrate [kbit/s]: "
+
+msgid "Read from microphone"
+msgstr "Lire depuis le microphone"
+
+msgid "Send to speaker"
+msgstr "Envoyer à l'haut-parleur"
+
+msgid "Showing address ..."
+msgstr "Affichage de l'adresse ..."
+
+msgid "Show on {}"
+msgstr "Afficher sur {}"
+
+msgid "BitBox02 Status"
+msgstr "Statut BitBox02 "
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "Invalid xpub magic. Make sure your {} device is set to the correct chain."
+msgstr "Le magique xpub est invalide. Assurez-vous que votre appareil {} est réglé sur la chaîne correcte."
+
+msgid "Encryption and decryption are currently not supported for {}"
+msgstr "Cryptage et décryptage ne sont pas actuellement pris en charge pour {}"
+
+msgid "Error showing address"
+msgstr "Erreur lors de l'affichage d'adresse"
+
+msgid "This function is only available for standard wallets when using {}."
+msgstr "Cette fonction est uniquement disponible pour les portefeuilles standard lors de l'utilisation de {}."
+
+msgid "Coldcard Status"
+msgstr "Statut Coldcard"
+
+msgid "{} Settings"
+msgstr "Paramètres du {}"
+
+msgid "Master Fingerprint"
+msgstr "Empreinte digitale maîtresse"
+
+msgid "USB Serial"
+msgstr "USB Série"
+
+msgid "Firmware Version"
+msgstr "Version du firmware"
+
+msgid "Build Date"
+msgstr "Date de compilation"
+
+msgid "Bootloader"
+msgstr "Amorçage"
+
+msgid "Encryption and decryption are not implemented by {}"
+msgstr "Cryptage et décryptage ne sont pas implémentés par {}"
+
+msgid "Confirm the transaction output on your {} device"
+msgstr "Confirmez la destination de la transaction sur votre appareil {}"
+
+msgid "Confirm internal entropy on your {} device to begin"
+msgstr "Confirmez l'entropie interne sur votre appareil {} pour commencer"
+
+msgid "Write down the seed word shown on your {}"
+msgstr "Écrivez le mot de graine affiché sur votre {}"
+
+msgid "Confirm on your {} that you want to wipe it clean"
+msgstr "Confirmez sur votre {} que vous voulez complètement le réinitialiser"
+
+msgid "Confirm on your {} device the message to sign"
+msgstr "Confirmez sur votre appareil {} le message à signer"
+
+msgid "Confirm the total amount spent and the transaction fee on your {} device"
+msgstr "Confirmez la somme totale dépensée et les frais de transaction sur votre appareil {}"
+
+msgid "Confirm wallet address on your {} device"
+msgstr "Confirmez l'adresse du portefeuille sur votre appareil {}"
+
+msgid "Check your {} device to continue"
+msgstr "Vérifiez votre appareil {} afin de continuer"
+
+msgid "Enter a new PIN for your {}:"
+msgstr "Saisir un nouveau code PIN pour votre {} :"
+
+msgid ""
+"Re-enter the new PIN for your {}.\n"
+"\n"
+"NOTE: the positions of the numbers have changed!"
+msgstr ""
+"Entrer à nouveau le nouveau PIN pour votre {}.\n"
+"\n"
+"REMARQUE: les positions des chiffres ont été changées !"
+
+msgid "Enter your current {} PIN:"
+msgstr "Saisir votre code PIN {} actuel :"
+
+msgid "The PIN cannot be longer than 9 characters."
+msgstr "Le PIN ne peut pas être plus long que 9 caractères."
+
+msgid "Enter a passphrase to generate this wallet.  Each time you use this wallet your {} will prompt you for the passphrase.  If you forget the passphrase you cannot access the bitcoins in the wallet."
+msgstr "Entrez une phrase secrète pour générer ce portefeuille. À chaque fois que vous utiliserez ce portefeuille, votre {} vous demandera d'entrer la phrase secrète. Si vous oubliez la phrase secrète, vous ne pourrez pas accéder aux bitcoins contenus dans le portefeuille."
+
+msgid "Enter the passphrase to unlock this wallet:"
+msgstr "Saisir la phrase secrète pour débloquer ce portefeuille :"
+
+msgid "Too long passphrase ({} > 50 chars)."
+msgstr "Phrase secrète trop longue ({} > 50 cars.)."
+
+msgid "Step {}/24.  Enter seed word as explained on your {}:"
+msgstr "Étape {}/24. Entrer mot de graine comme expliqué sur votre {} :"
+
+msgid "Confirm on your {} device to disable passphrases"
+msgstr "Confirmez sur votre appareil {} pour désactiver les phrases secrètes"
+
+msgid "Confirm on your {} device to enable passphrases"
+msgstr "Confirmez sur votre appareil {} pour activer les phrases secrètes"
+
+msgid "Confirm the new label on your {} device"
+msgstr "Confirmez le nouveau libellé sur votre appareil {}"
+
+msgid "Confirm on your {} device to change your home screen"
+msgstr "Confirmez sur votre appareil {} pour changer votre fond d'écran"
+
+msgid "Confirm on your {} device to disable PIN protection"
+msgstr "Confirmez sur votre appareil {} pour désactiver la protection par code PIN"
+
+msgid "Confirm on your {} device to change your PIN"
+msgstr "Confirmez sur votre appareil {} pour changer votre code PIN"
+
+msgid "Confirm on your {} device to set a PIN"
+msgstr "Confirmez sur votre appareil {} pour configurer un code PIN"
+
+msgid "Outdated {} firmware for device labelled {}. Please download the updated firmware from {}"
+msgstr "Le firmware {} obsolète pour l'appareil libellé {}. Veuillez télécharger le firmware mise à jour depuis {}"
+
+msgid "The device was disconnected."
+msgstr "Le périphérique a été déconnecté."
+
+msgid "Your device firmware is too old"
+msgstr "Le firmware de votre appareil est trop ancien"
+
+msgid "Passphrases allow you to access new wallets, each hidden behind a particular case-sensitive passphrase."
+msgstr "Les phrases secrètes vous permettent d'accéder à de nouveaux portefeuilles, chacun caché derrière une phrase secrète spécifique et sensible à la case."
+
+msgid "You need to create a separate Electrum wallet for each passphrase you use as they each generate different addresses.  Changing your passphrase does not lose other wallets, each is still accessible behind its own passphrase."
+msgstr "Vous devez créer un portefeuille Electrum distinct pour chaque phrase secrète que vous utilisez car chacune génère des adresses différentes. Changer la phrase secrète ne détruit pas les autres portefeuilles, chacun est toujours accessible à l'aide de sa propre phrase secrète."
+
+msgid "You should enable PIN protection.  Your PIN is the only protection for your bitcoins if your device is lost or stolen."
+msgstr "Vous devriez activer la protection par code PIN. Utiliser un code PIN est la seule manière de protéger vos bitcoins si votre appareil est perdu ou volé."
+
+msgid "If you forget a passphrase you will be unable to access any bitcoins in the wallet behind it.  A passphrase is not a PIN. Only change this if you are sure you understand it."
+msgstr "Si vous oubliez une phrase secrète, vous serez incapable d'accéder aux bitcoins du portefeuille associé. Une phrase secrète n'est pas un code PIN. Ne changez ce paramètre que si vous êtes certain(e) de le comprendre."
+
+msgid "KeepKey Seed Recovery"
+msgstr "Graine de récupération KeepKey"
+
+msgid "Accept Word"
+msgstr "Accepter Mot"
+
+msgid "Seed Entered"
+msgstr "Graine entrée"
+
+msgid "Enter PIN"
+msgstr "Saisir le code PIN"
+
+msgid "Enter a label to name your device:"
+msgstr "Entrez un libellé pour nommer votre appareil :"
+
+msgid "Select your seed length:"
+msgstr "Sélectionnez la longueur de votre graine :"
+
+msgid "{} words"
+msgstr "{} mots"
+
+msgid "Enable PIN protection"
+msgstr "Activer la protection PIN"
+
+msgid "Enter your BIP39 mnemonic:"
+msgstr "Entrez votre graine mnémonique BIP39 :"
+
+msgid "Enter the master private key beginning with xprv:"
+msgstr "Entrer la clé privée maîtresse commençant avec xprv :"
+
+msgid "Enter your PIN (digits 1-9):"
+msgstr "Entrez votre code PIN (chiffres 1-9):"
+
+msgid "Enable passphrases"
+msgstr "Activer les phrases secrètes"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "Enable Passphrases"
+msgstr "Activer les phrases secrètes"
+
+msgid "Disable Passphrases"
+msgstr "Désactiver les phrases secrètes"
+
+msgid "Set a PIN"
+msgstr "Définir un PIN"
+
+msgid "Change PIN"
+msgstr "Modifier le PIN"
+
+msgid "Confirm Toggle Passphrase Protection"
+msgstr "Confirmer l'activation / désactivation de la protection par phrase secrète"
+
+msgid "Are you sure you want to proceed?"
+msgstr "Êtes-vous sûr de vouloir continuer ?"
+
+msgid "Confirm Device Wipe"
+msgstr "Confirmation de réinitialisation d'appareil"
+
+msgid ""
+"Are you SURE you want to wipe the device?\n"
+"Your wallet still has bitcoins in it!"
+msgstr ""
+"Êtes-vous SÛR de vouloir effacer l'appareil?\n"
+"Votre portefeuille contient encore des bitcoins !"
+
+msgid "{:2d} minutes"
+msgstr "{:2d} minutes"
+
+msgid "Device Label"
+msgstr "Libellé de l'appareil"
+
+msgid "PIN set"
+msgstr "Code PIN défini"
+
+msgid "Passphrases"
+msgstr "Phrases secrètes"
+
+msgid "Device ID"
+msgstr "ID de l'appareil"
+
+msgid "Bootloader Hash"
+msgstr "Hash du bootloader"
+
+msgid "Supported Coins"
+msgstr "Monnaies prises en charge"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Initialized"
+msgstr "Initialisé"
+
+msgid "Name this {}.  If you have multiple devices their labels help distinguish them."
+msgstr "Nommez ce {}. Si vous avez plusieurs appareils, leurs libellés vous aideront à les distinguer."
+
+msgid "Apply"
+msgstr "Appliquer"
+
+msgid "PIN Protection"
+msgstr "Protection par code PIN"
+
+msgid "PIN protection is strongly recommended.  A PIN is your only protection against someone stealing your bitcoins if they obtain physical access to your {}."
+msgstr "Une protection par code PIN et fortement recommandée. Un code PIN est la seule protection empêchant quelqu'un ayant un accès physique à votre {} de voler vos bitcoins."
+
+msgid "Session Timeout"
+msgstr "Durée de session"
+
+msgid "Clear the session after the specified period of inactivity.  Once a session has timed out, your PIN and passphrase (if enabled) must be re-entered to use the device."
+msgstr "Efface la session après la période d'inactivité spécifiée.  Une fois qu'une session s'est écoulée, votre code PIN et votre phrase secrète (si elle est activée) doivent être entrés à nouveau pour utiliser l'appareil."
+
+msgid "Disable PIN"
+msgstr "Désactiver le code PIN"
+
+msgid "If you disable your PIN, anyone with physical access to your {} device can spend your bitcoins."
+msgstr "Si vous désactivez votre code PIN, n'importe qui bénéficiant d'un accès physique à votre appareil {} peut dépenser vos bitcoins."
+
+msgid "Wipe Device"
+msgstr "Réinitialiser l'appareil"
+
+msgid "Wipe the device, removing all data from it.  The firmware is left unchanged."
+msgstr "Réinitialise l'appareil, en effaçant toutes ses données. Le micrologiciel n'est pas impacté."
+
+msgid "Only wipe a device if you have the recovery seed written down and the device wallet(s) are empty, otherwise the bitcoins will be lost forever."
+msgstr "Ne réinitialisez un appareil que si vous avez noté la graine de récupération et que le(s) portefeuille(s) de l'appareil est (sont) vide(s), sinon les Bitcoins seront perdus à jamais."
+
+msgid "Advanced"
+msgstr "Avancé"
+
+msgid ""
+"Choose how you want to initialize your {}.\n"
+"\n"
+"The first two methods are secure as no secret information is entered into your computer.\n"
+"\n"
+"For the last two methods you input secrets on your keyboard and upload them to your {}, and so you should only do those on a computer you know to be trustworthy and free of malware."
+msgstr ""
+"Choisissez la manière d'initialiser votre {}.\n"
+"\n"
+"Les deux premières sont sécurisées du fait qu'aucune information secrète n'est entré sur votre ordinateur.\n"
+"\n"
+"N'utilisez les deux dernières méthodes que si votre ordinateur est sûr et ne contient pas de logiciel malveillant ! car vous aurez à taper vos secrets sur votre ordinateur et les télécharger sur votre {}."
+
+msgid "Let the device generate a completely new seed randomly"
+msgstr "Laisser l'appareil générer une nouvelle graine complètement aléatoirement"
+
+msgid "Recover from a seed you have previously written down"
+msgstr "Restaurer depuis une graine que vous avez précédemment écrite"
+
+msgid "Upload a BIP39 mnemonic to generate the seed"
+msgstr "Transmettre un mnémonique BIP39 pour générer la graine"
+
+msgid "Upload a master private key"
+msgstr "Transmettre une clé privée maîtresse"
+
+msgid "Error connecting to {} server"
+msgstr "Erreur de connexion au serveur {}"
+
+msgid "Your labels have been synchronised."
+msgstr "Vos libellés ont été synchronisés."
+
+msgid "Error synchronising labels"
+msgstr "Erreur lors de la synchronisation des libellés"
+
+msgid "Firmware version too old. Please update at"
+msgstr "Version du micrologiciel trop ancienne. Veuillez mettre à jour depuis"
+
+msgid "Firmware version (or \"Bitcoin\" app) too old for Segwit support. Please update at"
+msgstr "Version du micrologiciel (ou app \"Bitcoin\") trop ancienne pour prendre en charge SegWit. Veuillez mettre à jour depuis"
+
+msgid "Your Ledger is locked. Please unlock it."
+msgstr "Votre Ledger est verrouillé. Veuillez le déverrouiller."
+
+msgid "Your device might not have support for this functionality."
+msgstr "Votre appareil ne prend peut-être pas en charge cette fonctionnalité."
+
+msgid "Confirm Transaction on your Ledger device..."
+msgstr "Veuillez confirmer la transaction sur votre appareil Ledger..."
+
+msgid "Cancelled by user"
+msgstr "Annulé par l'utilisateur"
+
+msgid "Ledger Status"
+msgstr "Statut du Ledger"
+
+msgid "Send to cosigner"
+msgstr "Envoyer pour cosigner"
+
+msgid "Do you want to open it now?"
+msgstr "Souhaitez-vous l'ouvrir maintenant ?"
+
+msgid "{} encrypted for Revealer {}_{} saved as PNG and PDF at: "
+msgstr "{} chiffrés pour Revealer {}_{} enregistré en tant que PNG et PDF dans : "
+
+msgid "Always check your backups."
+msgstr "Toujours vérifier vos sauvegardes."
+
+msgid "your seed extension will <b>not</b> be included in the encrypted backup."
+msgstr "votre extension de graine <b>ne sera pas</b> inclue dans la sauvegarde chiffrée."
+
+msgid "Digital Revealer ({}_{}) saved as PNG and PDF at:"
+msgstr "Revealer numérique ({}_{}) enregistré en tant que PNG et PDF vers:"
+
+msgid "Revealers starting with 0 are not secure due to a vulnerability."
+msgstr "Les Revealer commençant avec 0 ne sont pas sécurisé à cause d'une vulnérabilité."
+
+msgid "More info at: {}"
+msgstr "Plus d'informations sur : {}"
+
+msgid "Proceed at your own risk."
+msgstr "Poursuivez à vos propres risques."
+
+msgid "This version supports a maximum of {} characters."
+msgstr "Cette version prend en charge un maximum de {} caractères."
+
+msgid "Warning "
+msgstr "Attention"
+
+msgid "Encrypt {}'s seed"
+msgstr "Crypter la clé de diversification de {}"
+
+msgid "Encrypt custom secret"
+msgstr "Crypter le secret personnalisé"
+
+msgid "Custom secret"
+msgstr "Secret personnalisé"
+
+msgid "seed"
+msgstr "graine"
+
+msgid "Calibration sheet"
+msgstr "Feuille de calibrage"
+
+msgid "Instructions:"
+msgstr "Instructions :"
+
+msgid "2. Align your Revealer borderlines to the dashed lines on the top and left."
+msgstr "2. Alignez vos limites Revealer sur les lignes pointillées en haut et à gauche."
+
+msgid "3. Press slightly the Revealer against the paper and read the numbers that best match on the opposite sides. "
+msgstr "3. Appuyez légèrement le Revealer contre le papier et lisez les chiffres qui correspondent le mieux sur les côtés opposés. "
+
+msgid "4. Type the numbers in the software"
+msgstr "4. Entrez les chiffres dans le logiciel"
+
+msgid "Revealer - Printer calibration settings"
+msgstr "Révélateur - Paramètres de calibration d'imprimante"
+
+msgid "If you have an old printer, or want optimal precision"
+msgstr "Si vous avez une ancienne imprimante ou vous souhaitez une précision optimale"
+
+msgid "print the calibration pdf and follow the instructions "
+msgstr "imprimez le pdf d'étalonnage et suivez les instructions "
+
+msgid "Open calibration pdf"
+msgstr "Ouvrir le PDF de calibration"
+
+msgid "Calibration values:"
+msgstr "Valeurs de calibrage :"
+
+msgid "Right side"
+msgstr "Côté droit"
+
+msgid "Bottom"
+msgstr "Bas"
+
+msgid "Complete the initialization process on your {} device"
+msgstr "Terminez le processus d'initialisation de votre appareil {}."
+
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "Sélectionnez sur votre appareil {} l'endroit où entrer votre phrase secrète"
+
+msgid "Enter passphrase on device?"
+msgstr "Saisir la passphrase sur l'appareil ?"
+
+msgid ""
+"Enter the recovery words by pressing the buttons according to what the device shows on its display.  You can also use your NUMPAD.\n"
+"Press BACKSPACE to go back a choice or word.\n"
+msgstr ""
+"Entrer les mots de récupération en pressant les boutons selon ce qui est affiché sur l'écran de votre appareil. Vous pouvez également utiliser votre PAVÉ NUMÉRIQUE.\n"
+"Pressez RETOUR ARRIÈRE pour revenir sur un choix ou mot.\n"
+
+msgid ""
+"In seedless mode, the mnemonic seed words are never shown to the user.\n"
+"There is no backup, and the user has a proof of this.\n"
+"This is an advanced feature, only suggested to be used in redundant multisig setups."
+msgstr ""
+"En mode sans graine, les mots de la graine mnémonique ne sont jamais affichés à l'utilisateur.\n"
+"Il n'y a pas de sauvegarde et l'utilisateur a une preuve de cela.\n"
+"Ceci est une fonctionnalité avancée uniquement suggérée pour une utilisation dans un montage de multi-signatures redondantes."
+
+msgid "Trezor Matrix Recovery"
+msgstr "Récupération Matrice Trezor"
+
+msgid "Enter Passphrase on Device"
+msgstr "Saisir la passphrase sur l'appareil"
+
+msgid "{:d} words"
+msgstr "{:d} mots"
+
+msgid "Show expert settings"
+msgstr "Montrer les paramètres experts"
+
+msgid "Select recovery type:"
+msgstr "Sélectionnez le type de récupération :"
+
+msgid "Scrambled words"
+msgstr "Mots mélangés"
+
+msgid "Matrix"
+msgstr "Matrice"
+
+msgid "Firmware version too old."
+msgstr "Version du firmware trop ancienne."
+
+msgid "Choose Homescreen"
+msgstr "Choisissez l'écran principal"
+
+msgid "Homescreen"
+msgstr "Écran d'accueil"
+
+msgid "Change..."
+msgstr "Changer..."
+
+msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
+msgstr "Le paquet 'PIL' requis n'est pas disponible - Veuillez l'installer or utiliser le site Web Trezor à la place."
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "Vous pouvez modifier le fond d'écran de votre appareil pour le personnaliser. Vous devez choisir une image monochrome noire et blanche de {} x {}."
+
+msgid "Choose how you want to initialize your {}."
+msgstr "Choisissez la manière dont vous souhaitez initialiser votre {}."
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"Vous serez invité à entrer 24 mots peut importe la longueur réelle de votre graine. Si vous saisissez un mot de manière incorrecte ou si vous l’orthographiez mal, vous ne pouvez ni le modifier, ni revenir en arrière - vous devrez recommencer depuis le début.\n"
+"\n"
+"Veuillez donc entrer les mots avec soin !"
+
+msgid "Please enter your Google Authenticator code:"
+msgstr "Veuillez entrer votre code Google Authenticator :"
+
+msgid "Error connecting to server"
+msgstr "Erreur de connexion au serveur"
+
+msgid "Invalid one-time password."
+msgstr "Mot de passe unique invalide."
+
+msgid "This wallet was restored from seed, and it contains two master private keys."
+msgstr "Ce portefeuille a été restaurée depuis une graine et il contient deux clés privées maîtresse."
+
+msgid "Therefore, two-factor authentication is disabled."
+msgstr "Par conséquent l'authentification deux facteurs est désactivée."
+
+msgid "TrustedCoin"
+msgstr "TrustedCoin"
+
+msgid "Authorization"
+msgstr "Autorisation"
+
+msgid "Please enter your Google Authenticator code"
+msgstr "Veuillez entrer votre code Google Authenticator"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "If you have lost your second factor, you need to restore your wallet from seed in order to request a new code."
+msgstr "Si vous avez perdu votre second facteur, vous avez besoin de restaurer votre portefeuille depuis votre graine afin de demander un nouveau code."
+
+msgid "If you keep experiencing network problems, try using a Tor proxy."
+msgstr "Si vous continuez à rencontrer des problèmes réseau, essayez d'utiliser un proxy Tor."
+
+msgid "Requesting account info from TrustedCoin server..."
+msgstr "Requête des informations du compte depuis le serveur de TrustedCoin..."
+
+msgid "Server not reachable."
+msgstr "Serveur indisponible."
+
+msgid "TrustedCoin Information"
+msgstr "Information TrustedCoin"
+
+msgid "This wallet is protected by TrustedCoin's two-factor authentication."
+msgstr "Ce portefeuille est protégé par l'authentification à deux facteur de TrustedCoin."
+
+msgid "For more information, visit"
+msgstr "Pour plus d'informations, visitez"
+
+msgid "TrustedCoin charges a small fee to co-sign transactions. The fee depends on how many prepaid transactions you buy. An extra output is added to your transaction every time you run out of prepaid transactions."
+msgstr "TrustedCoin facture de petits frais pour cosigner des transactions. Les frais dépendent de la quantité de transactions prépayées que vous achetez. Une sortie additionnelle est ajoutées à vos transactions chaque fois que vous aurez épuisé vos transactions prépayées."
+
+msgid "Your wallet has {} prepaid transactions."
+msgstr "Votre portefeuille a {} transactions prépayées."
+
+msgid "Create or restore"
+msgstr "Créer ou restaurer"
+
+msgid "Then, enter your Google Authenticator code:"
+msgstr "Ensuite, entrez votre code Google Authenticator :"
+
+msgid "Google Authenticator code:"
+msgstr "Code Google Authenticator :"
+
+msgid "Restore 2FA wallet"
+msgstr "Restaurer un portefeuille 2FA"
+
+msgid "Your wallet file is: {}."
+msgstr "Votre ficher de portefeuille est : {}."
+
+msgid "Two-factor authentication is a service provided by TrustedCoin.  It uses a multi-signature wallet, where you own 2 of 3 keys.  The third key is stored on a remote server that signs transactions on your behalf.  To use this service, you will need a smartphone with Google Authenticator installed."
+msgstr "L'authentification à deux facteur est un service fournit par TrustedCoin. Il utilise un portefeuille à signatures multiples dans lequel vous possédez 2 des 3 clés. La troisième clé est stockée sur un serveur distant qui signe les transactions en votre nom. Pour utiliser ce service, vous aurez besoin d'un smartphone avec Google Authenticator installé."
+
+msgid "A small fee will be charged on each transaction that uses the remote server.  You may check and modify your billing preferences once the installation is complete."
+msgstr "Des frais modiques seront appliqués sur chaque transaction qui utilise le serveur distant. Vérifiez et modifiez vos préférences de facturation une fois l'installation terminé."
+
+msgid "Note that your coins are not locked in this service.  You may withdraw your funds at any time and at no cost, without the remote server, by using the 'restore wallet' option with your wallet seed."
+msgstr "Remarquez que votre argent n'est pas verrouillé dans ce service. Vous pouvez retirer vos fonds à n'importe quel moment et sans frais, sans le serveur distant, en utilisant l'option 'Restaurer Portefeuille' avec la graine de votre portefeuille."
+
+msgid "The next step will generate the seed of your wallet.  This seed will NOT be saved in your computer, and it must be stored on paper.  To be safe from malware, you may want to do this on an offline computer, and move your wallet later to an online computer."
+msgstr "La prochaine étape va générer la graine de votre portefeuille. Cette graine NE SERA PAS enregistrée sur votre ordinateur et elle devra être écrite sur papier. Pour être à l'abri d'un malware vous devriez peut-être faire cette opération sur un ordinateur hors ligne et déplacer votre portefeuille plus tard sur un ordinateur en ligne."
+
+msgid "Two-factor authentication is a service provided by TrustedCoin. To use it, you must have a separate device with Google Authenticator."
+msgstr "L'authentification à deux facteur est un service fournit par TrustedCoin. Pour l'utiliser vous avez besoin d'un appareil séparé avec Google Authenticator."
+
+msgid "This service uses a multi-signature wallet, where you own 2 of 3 keys.  The third key is stored on a remote server that signs transactions on your behalf. A small fee will be charged on each transaction that uses the remote server."
+msgstr "Ce service utilises portefeuille à signatures multiples dans lequel vous possédez 2 des 3 clés. La troisième clé est stockée sur un serveur distant qui signe les transactions en votre nom. De petits frais seront facturés pour chaque transaction qui utilisent le serveur distant."
+
+msgid "Enter the seed for your 2-factor wallet:"
+msgstr "Entrer la graine pour votre portefeuille 2-facteurs :"
+
+msgid "Select server automatically"
+msgstr "Sélectionner un serveur automatiquement"
+
+msgid "Spend only confirmed coins"
+msgstr "Dépense seulement la monnaie confirmée"
+
+msgid "Spend only confirmed inputs."
+msgstr "Dépense seulement les entrées confirmées."
+
+msgid "Enable output value rounding"
+msgstr "Activer l'arrondi de la valeur de sortie"
+
+msgid "Set the value of the change output so that it has similar precision to the other outputs."
+msgstr "Définir la valeur de la sortie de change afin qu'elle ait une précision similaire aux autres sorties."
+
+msgid "This might improve your privacy somewhat."
+msgstr "Ceci pourrait améliorer votre vie privée quelque peu."
+
+msgid "If enabled, at most 100 satoshis might be lost due to this, per transaction."
+msgstr "Si activé, au plus 100 satoshis par transaction pourraient être perdus à cause de cela."
+
+msgid "Download historical rates"
+msgstr "Télécharger les taux historiques"
+
+msgid "Create recoverable channels"
+msgstr "Créer des canaux récupérables"
+
+msgid ""
+"Add extra data to your channel funding transactions, so that a static backup can be recovered from your seed.\n"
+"\n"
+"Note that static backups only allow you to request a force-close with the remote node. This assumes that the remote node is still online, did not lose its data, and accepts to force close the channel.\n"
+"\n"
+"If this is enabled, other nodes cannot open a channel to you. Channel recovery data is encrypted, so that only your wallet can decrypt it. However, blockchain analysis will be able to tell that the transaction was probably created by Electrum."
+msgstr ""
+"Ajoutez des données supplémentaires aux transactions de financement de votre canal, afin qu'une sauvegarde statique puisse être récupérée à partir de votre clé.\n"
+"\n"
+"Notez que les sauvegardes statiques vous permettent uniquement de demander une fermeture forcée du nœud à distance. Cela suppose que le nœud à distance est toujours en ligne, qu'il n'a pas perdu ses données et qu'il accepte de forcer la fermeture du canal.\n"
+"\n"
+"Si cette option est activée, les autres nœuds ne peuvent pas ouvrir un canal vers vous. Les données de récupération des canaux sont cryptées, de sorte que seul votre portefeuille peut les décrypter. Toutefois, l'analyse de la blockchain permettra de déterminer que la transaction a probablement été créée par Electrum."
+
+msgid "Color theme"
+msgstr "Couleur de thème"
+
+msgid "Download missing data"
+msgstr "Télécharger les données manquantes"
+
+msgid ""
+"Download parent transactions from the network.\n"
+"Allows filling in missing fee and input details."
+msgstr ""
+"Télécharger les transactions parents à partir du réseau.\n"
+"Permettre de compléter les données manquantes relatives aux frais et à l'entrée."
+
+msgid "Edit fees manually"
+msgstr "Changer les frais manuellement"
+
+msgid "Edit Locktime"
+msgstr "Modifier le temps de verrouillage"
+
+msgid "Zeros after decimal point"
+msgstr "Zéros après la virgule"
+
+msgid "Number of zeros displayed after the decimal point. For example, if this is set to 2, \"1.\" will be displayed as \"1.00\""
+msgstr "Nombre de zéros affichés après la virgule décimale. Par exemple, si ceci est réglé sur 2, \"1.\" s'affichera comme \"1.00\""
+
+msgid "Add thousand separators to bitcoin amounts"
+msgstr "Ajouter des séparateurs de milliers aux montants en Bitcoin"
+
+msgid "Online Block Explorer"
+msgstr "Explorateur de blocs en ligne"
+
+msgid "Choose which online block explorer to use for functions that open a web browser"
+msgstr "Choisir l'explorateur de blocs en ligne à utiliser pour les fonctions, cela ouvrira votre navigateur Web"
+
+msgid "Video Device"
+msgstr "Appareil vidéo"
+
+msgid "For scanning QR codes."
+msgstr "Pour scanner des codes QR."
+
+msgid "OpenAlias record, used to receive coins and to sign payment requests."
+msgstr "Enregistrement OpenAlias, utilisé pour recevoir de l'argent et signer les ordres de paiement."
+
+msgid "The following alias providers are available:"
+msgstr "Les alias suivants sont disponibles :"
+
+msgid "Automatically check for software updates"
+msgstr "Vérifier les mises à jour automatiquement"
+
+msgid "Write logs to file"
+msgstr "Écrire les journaux dans un fichier"
+
+msgid "Debug logs can be persisted to disk. These are useful for troubleshooting."
+msgstr "Les journaux de débogage peuvent être conservés sur le disque. Ils sont utiles pour le dépannage."
+
+msgid "Select which language is used in the GUI (after restart)."
+msgstr "Sélectionner la langue utilisée pour l'interface graphique (après redémarrage)."
+
+msgid "Too short."
+msgstr "Trop court."
+
+msgid "Invalid length."
+msgstr "Longueur invalide."
+
+msgid "Completed {} of {} groups needed"
+msgstr "Complété {} de {} groupes requis"
+
+msgid "Insufficient funds"
+msgstr "Fonds insuffisants"
+
+msgid "Dynamic fee estimates not available"
+msgstr "Estimation dynamique des frais non disponible"
+
+msgid "Incorrect password"
+msgstr "Mot de passe incorrect"
+
+msgid "Transaction is unrelated to this wallet."
+msgstr "La transaction est sans rapport avec ce portefeuille."
+
+msgid "Failed to import from file."
+msgstr "Échec lors de l'import depuis un fichier."
+
+msgid "Failed to export to file."
+msgstr "Échec lors de l'exportation vers un fichier."
+
+msgid "No Data"
+msgstr "Aucune donnée"
+
+msgid "Invalid JSON code."
+msgstr "Code JSON invalide."
+
+msgid "Not yet available"
+msgstr "Pas encore disponible"
+
+msgid "Unconfirmed parent"
+msgstr "Parent non confirmé"
+
+msgid "Not Verified"
+msgstr "Non vérifié"
+
+msgid "Local"
+msgstr "Local"
+
+msgid "Not enough funds on address."
+msgstr "Fonds insuffisants sur cette l'adresse."
+
+msgid "Cannot bump fee"
+msgstr "Impossible d'augmenter les frais"
+
+msgid "Cannot cancel transaction"
+msgstr "Impossible d'annuler la transaction"
+
+msgid "Cannot create child transaction"
+msgstr "Impossible de créer une transaction enfant"
+
+msgid "Wallet file corruption detected. Please restore your wallet from seed, and compare the addresses in both files"
+msgstr "Corruption du fichier de portefeuille détectée. Veuillez restaurer votre portefeuille depuis la graine et comparer les adresses dans les deux fichiers"
+
+msgid "Decrease payment"
+msgstr "Réduire le paiement"
+
+msgid "Address not in wallet: {}"
+msgstr "Adresse(s) absente(s) du portefeuille : {}"
+
+msgid "{} confirmations"
+msgstr "{} confirmations"
+
+msgid "Not verified"
+msgstr "Non vérifié"
+
+msgid "Signed"
+msgstr "Signé"
+
+msgid "Unsigned"
+msgstr "Non signé"
+
+msgid "Partially signed"
+msgstr "Partiellement signé"
+
+msgid "All outputs are non-change is_mine"
+msgstr "Toutes les sorties sont sans changement, c'est le mien"
+
+msgid "Could not figure out which outputs to keep"
+msgstr "Impossible de déterminer les sorties à garder"
+
+msgid "Could not find suitable outputs"
+msgstr "Impossible de trouver des sorties appropriées"
+
+msgid "Could not find suitable output"
+msgstr "Impossible de trouver une sortie appropriée"
+
+msgid "Could not find coins for output"
+msgstr "Impossible de trouver des monnaies pour la sortie"
+
+msgid "Invalid Bitcoin address."
+msgstr "Adresse Bitcoin invalide."
+
+msgid "This is a watching-only wallet."
+msgstr "Ceci est un portefeuille spectateur."
+
+msgid "Cannot sign messages with this type of address:"
+msgstr "Impossible de signer des messages avec ce type d’adresse :"
+
+msgid "Signing with an address actually means signing with the corresponding private key, and verifying with the corresponding public key. The address you have entered does not have a unique public key, so these operations cannot be performed."
+msgstr "Signer avec une adresse signifie en réalité signer avec la clé privée correspondante et vérifier avec la clé publique correspondante. L'adresse que vous avez entrée n'a pas de clé publique unique ainsi ces opérations ne peuvent pas être effectuées."
+
+msgid "The operation is undefined. Not just in Electrum, but in general."
+msgstr "Cette opération est indéfinie. Pas uniquement dans Electrum mais en général."
+
+msgid "Invalid Public key"
+msgstr "Clé publique invalide"
+
+msgid "The fee for this transaction seems unusually high."
+msgstr "Les frais pour cette transaction semblent anormalement élevés."
+
+msgid "({}% of amount)"
+msgstr "({}% du montant)"
+
+msgid "This request has expired"
+msgstr "La requête a expiré"
+
+msgid "This request cannot be paid on-chain"
+msgstr "Cette demande ne peut pas être payée sur la chaîne"
+
+msgid "New transaction: {}"
+msgstr "Nouvelle transaction : {}"
+
+msgid "invalid address"
+msgstr "adresse invalide"
+
+msgid "address already in wallet"
+msgstr "adresse déjà utilisée dans le portefeuille"
+
+msgctxt "About|"
+msgid "About Electrum"
+msgstr "À propos d'Electrum"
+
+msgctxt "About|"
+msgid "Version"
+msgstr "Version"
+
+msgctxt "About|"
+msgid "License"
+msgstr "Licence"
+
+msgctxt "About|"
+msgid "MIT License"
+msgstr "Licence MIT"
+
+msgctxt "About|"
+msgid "Homepage"
+msgstr "Page d'accueil"
+
+msgctxt "About|"
+msgid "Developers"
+msgstr "Développeurs"
+
+msgctxt "About|"
+msgid "Distributed by Electrum Technologies GmbH"
+msgstr "Distribué par Electrum Technologies GmbH"
+
+msgctxt "AddressDelegate|"
+msgid "tx"
+msgstr "Tx"
+
+msgctxt "AddressDetails|"
+msgid "Address"
+msgstr "Adresse"
+
+msgctxt "AddressDetails|"
+msgid "Frozen"
+msgstr "Bloqué"
+
+msgctxt "AddressDetails|"
+msgid "Balance"
+msgstr "Solde"
+
+msgctxt "AddressDetails|"
+msgid "Transactions"
+msgstr "Transactions"
+
+msgctxt "AddressDetails|"
+msgid "Label"
+msgstr "Libellé"
+
+msgctxt "AddressDetails|"
+msgid "Script type"
+msgstr "Type de script"
+
+msgctxt "AddressDetails|"
+msgid "Derivation path"
+msgstr "Chemin de dérivation"
+
+msgctxt "AddressDetails|"
+msgid "Public keys"
+msgstr "Clés publiques"
+
+msgctxt "AddressDetails|"
+msgid "Public key"
+msgstr "Clé publique"
+
+msgctxt "AddressDetails|"
+msgid "Private key"
+msgstr "Clé privée"
+
+msgctxt "AddressDetails|"
+msgid "Delete"
+msgstr "Supprimer"
+
+msgctxt "Addresses|"
+msgid "Addresses"
+msgstr "Adresses"
+
+msgctxt "Addresses|"
+msgid "Coins"
+msgstr "Pièces"
+
+msgctxt "Addresses|"
+msgid "Freeze"
+msgstr "Bloquer"
+
+msgctxt "Addresses|"
+msgid "Unfreeze"
+msgstr "Débloquer"
+
+msgctxt "Addresses|"
+msgid "addresses"
+msgstr "adresses"
+
+msgctxt "BIP39RecoveryDialog|"
+msgid "Choose an account to restore."
+msgstr "Choisissez un compte à restaurer."
+
+msgctxt "BIP39RecoveryDialog|"
+msgid "No existing accounts found."
+msgstr "Aucun compte existant n'a été trouvé."
+
+msgctxt "BalanceDetails|"
+msgid "Lightning"
+msgstr "Réseau Lightning"
+
+msgctxt "BalanceDetails|"
+msgid "Unconfirmed"
+msgstr "Non confirmé"
+
+msgctxt "BalanceDetails|"
+msgid "Frozen"
+msgstr "Bloqué"
+
+msgctxt "BalanceDetails|"
+msgid "Can send"
+msgstr "Peut envoyer"
+
+msgctxt "BalanceDetails|"
+msgid "Can receive"
+msgstr "Peut recevoir"
+
+msgctxt "BalanceDetails|"
+msgid "Open Channel"
+msgstr "Canal ouvert"
+
+msgctxt "BalanceSummary|"
+msgid "Balance"
+msgstr "Solde"
+
+msgctxt "BalanceSummary|"
+msgid "Lightning"
+msgstr "Réseau Lightning"
+
+msgctxt "BtcField|"
+msgid "Amount"
+msgstr "Montant"
+
+msgctxt "ChannelDetails|"
+msgid "Channel Backup"
+msgstr "Sauvegarde de la chaîne"
+
+msgctxt "ChannelDetails|"
+msgid "Capacity"
+msgstr "Capacité"
+
+msgctxt "ChannelDetails|"
+msgid "Can send"
+msgstr "Peut envoyer"
+
+msgctxt "ChannelDetails|"
+msgid "Unfreeze"
+msgstr "Débloquer"
+
+msgctxt "ChannelDetails|"
+msgid "Freeze"
+msgstr "Bloquer"
+
+msgctxt "ChannelDetails|"
+msgid "Can receive"
+msgstr "Peut recevoir"
+
+msgctxt "ChannelDetails|"
+msgid "Backup"
+msgstr "sauvegarde"
+
+msgctxt "ChannelDetails|"
+msgid "Close channel"
+msgstr "Fermer le canal"
+
+msgctxt "Channels|"
+msgid "Open Channel"
+msgstr "Canal ouvert"
+
+msgctxt "Channels|"
+msgid "Do you want to create your first channel?"
+msgstr "Souhaitez-vous créer votre première chaîne ?"
+
+msgctxt "CloseChannelDialog|"
+msgid "Cooperative close"
+msgstr "Fermeture coopérative"
+
+msgctxt "CloseChannelDialog|"
+msgid "Close channel"
+msgstr "Fermer le canal"
+
+msgctxt "CloseChannelDialog|"
+msgid "Request sent"
+msgstr "Requête envoyée"
+
+msgctxt "CloseChannelDialog|"
+msgid "Channel closed"
+msgstr "Canal fermé"
+
+msgctxt "ConfirmTxDialog|"
+msgid "Fee"
+msgstr "Frais"
+
+msgctxt "ConfirmTxDialog|"
+msgid "Options"
+msgstr "Options"
+
+msgctxt "ConfirmTxDialog|"
+msgid "Use multiple change addresses"
+msgstr "Utiliser plusieurs adresses de monnaie"
+
+msgctxt "ConfirmTxDialog|"
+msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
+msgstr "Dans certains cas, utilisez jusqu' à 3 adresses pour diviser de grandes quantités de pièces et obscurcir l'adresse du destinataire."
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Bump Fee"
+msgstr "Frais supplémentaires"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "A CPFP is a transaction that sends an unconfirmed output back to yourself, with a high fee. The goal is to have miners confirm the parent transaction in order to get the fee attached to the child transaction."
+msgstr "Un CPFP est une transaction qui vous renvoie une sortie non confirmée, avec des frais élevés. L'objectif est de faire confirmer par les mineurs la transaction mère afin d'obtenir les frais liés à la transaction secondaire."
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Total size"
+msgstr "Taille totale"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Total fee"
+msgstr "Total des frais"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "ExceptionDialog|"
+msgid "Sorry!"
+msgstr "Désolé!"
+
+msgctxt "ExceptionDialog|"
+msgid "Something went wrong while executing Electrum."
+msgstr "Quelque chose c'est mal passé lors de l'exécution d'Electrum."
+
+msgctxt "ExceptionDialog|"
+msgid "To help us diagnose and fix the problem, you can send us a bug report that contains useful debug information:"
+msgstr "Pour nous aider à diagnostiquer et résoudre le problème, vous pouvez nous envoyer un rapport d'erreur contenant des information de débogage :"
+
+msgctxt "ExceptionDialog|"
+msgid "Show report contents"
+msgstr "Afficher le contenu du rapport"
+
+msgctxt "ExceptionDialog|"
+msgid "Please briefly describe what led to the error (optional):"
+msgstr "Veuillez brièvement décrire ce qui a mené à cette erreur (optionnel) :"
+
+msgctxt "ExceptionDialog|"
+msgid "Do you want to send this report?"
+msgstr "Souhaitez-vous envoyer ce rapport ?"
+
+msgctxt "ExceptionDialog|"
+msgid "Send Bug Report"
+msgstr "Expédier un rapport d'erreur"
+
+msgctxt "ExceptionDialog|"
+msgid "Not Now"
+msgstr "Pas pour l'instant"
+
+msgctxt "ExceptionDialog|"
+msgid "Error"
+msgstr "Erreur"
+
+msgctxt "ExportTxDialog|"
+msgid "Copy"
+msgstr "Copier"
+
+msgctxt "ExportTxDialog|"
+msgid "Copied!"
+msgstr "Copié !"
+
+msgctxt "ExportTxDialog|"
+msgid "Share"
+msgstr "Partager"
+
+msgctxt "FeeMethodComboBox|"
+msgid "ETA"
+msgstr "HAP"
+
+msgctxt "FeeMethodComboBox|"
+msgid "Mempool"
+msgstr "Mempool"
+
+msgctxt "FeeMethodComboBox|"
+msgid "Feerate"
+msgstr "Frais"
+
+msgctxt "FeePicker|"
+msgid "Target"
+msgstr "Cible"
+
+msgctxt "FeePicker|"
+msgid "Mining fee"
+msgstr "Frais de minage"
+
+msgctxt "FiatField|"
+msgid "Amount"
+msgstr "Montant"
+
+msgctxt "GenericShareDialog|"
+msgid "Copy"
+msgstr "Copier"
+
+msgctxt "GenericShareDialog|"
+msgid "Copied!"
+msgstr "Copié !"
+
+msgctxt "GenericShareDialog|"
+msgid "Share"
+msgstr "Partager"
+
+msgctxt "History|"
+msgid "Local"
+msgstr "Local"
+
+msgctxt "History|"
+msgid "Mempool"
+msgstr "Mempool"
+
+msgctxt "History|"
+msgid "Today"
+msgstr "Aujourd'hui"
+
+msgctxt "History|"
+msgid "Yesterday"
+msgstr "Hier"
+
+msgctxt "History|"
+msgid "Last week"
+msgstr "La semaine dernière"
+
+msgctxt "History|"
+msgid "Last month"
+msgstr "Le mois dernier"
+
+msgctxt "History|"
+msgid "Older"
+msgstr "Plus anciens"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Import additional addresses"
+msgstr "Importer d’autres adresses"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Import additional keys"
+msgstr "Importer d’autres clés"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Import"
+msgstr "Importer"
+
+msgctxt "InvoiceDialog|"
+msgid "Address"
+msgstr "Adresse"
+
+msgctxt "InvoiceDialog|"
+msgid "Description"
+msgstr "Description"
+
+msgctxt "InvoiceDialog|"
+msgid "Max"
+msgstr "Max"
+
+msgctxt "InvoiceDialog|"
+msgid "Payment hash"
+msgstr "Hash du paiement"
+
+msgctxt "InvoiceDialog|"
+msgid "Save"
+msgstr "Enregistrer"
+
+msgctxt "InvoiceDialog|"
+msgid "Payment sent."
+msgstr "Paiement envoyé."
+
+msgctxt "Invoices|"
+msgid "Delete"
+msgstr "Supprimer"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Paid"
+msgstr "Payé"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Date"
+msgstr "Date"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Amount received"
+msgstr "Montant reçu"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Amount sent"
+msgstr "Montant envoyé"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Transaction fee"
+msgstr "Frais de transaction"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Label"
+msgstr "Libellé"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Payment hash"
+msgstr "Hash du paiement"
+
+msgctxt "LnurlPayRequestDialog|"
+msgid "Description"
+msgstr "Description"
+
+msgctxt "LnurlPayRequestDialog|"
+msgid "Amount"
+msgstr "Montant"
+
+msgctxt "LnurlPayRequestDialog|"
+msgid "Message"
+msgstr "Message"
+
+msgctxt "LnurlWithdrawRequestDialog|"
+msgid "Description"
+msgstr "Description"
+
+msgctxt "LnurlWithdrawRequestDialog|"
+msgid "Amount"
+msgstr "Montant"
+
+msgctxt "MessageDialog|"
+msgid "Question"
+msgstr "Question"
+
+msgctxt "MessageDialog|"
+msgid "Message"
+msgstr "Message"
+
+msgctxt "MessageDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "MessageDialog|"
+msgid "No"
+msgstr "Non"
+
+msgctxt "MessageDialog|"
+msgid "Yes"
+msgstr "Oui"
+
+msgctxt "NetworkOverview|"
+msgid "Network"
+msgstr "Réseau"
+
+msgctxt "NetworkOverview|"
+msgid "Status"
+msgstr "Statut"
+
+msgctxt "NetworkOverview|"
+msgid "Server"
+msgstr "Serveur"
+
+msgctxt "NetworkOverview|"
+msgid "Lightning"
+msgstr "Réseau Lightning"
+
+msgctxt "NetworkOverview|"
+msgid "Proxy"
+msgstr "Proxy"
+
+msgctxt "NetworkOverview|"
+msgid "disabled"
+msgstr "Désactiver"
+
+msgctxt "NewWalletWizard|"
+msgid "Error"
+msgstr "Erreur"
+
+msgctxt "NostrConfigDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "NostrSwapServersDialog|"
+msgid "Fee"
+msgstr "Frais"
+
+msgctxt "OpenChannelDialog|"
+msgid "Max"
+msgstr "Max"
+
+msgctxt "OpenChannelDialog|"
+msgid "Open Channel"
+msgstr "Canal ouvert"
+
+msgctxt "OpenChannelDialog|"
+msgid "Error"
+msgstr "Erreur"
+
+msgctxt "OpenChannelDialog|"
+msgid "Channel established."
+msgstr "Canal établi."
+
+msgctxt "OpenWalletDialog|"
+msgid "Password"
+msgstr "Mot de passe"
+
+msgctxt "PasswordDialog|"
+msgid "Enter Password"
+msgstr "Saisir le mot de passe"
+
+msgctxt "PasswordDialog|"
+msgid "Password"
+msgstr "Mot de passe"
+
+msgctxt "PasswordDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "Preferences|"
+msgid "Preferences"
+msgstr "Préférences"
+
+msgctxt "Preferences|"
+msgid "User Interface"
+msgstr "Interface utilisateur"
+
+msgctxt "Preferences|"
+msgid "Language"
+msgstr "Langue"
+
+msgctxt "Preferences|"
+msgid "Please restart Electrum to activate the new GUI settings"
+msgstr "Veuillez redémarrer Electrum pour activer les nouveaux paramètres de l'interface graphique"
+
+msgctxt "Preferences|"
+msgid "Base unit"
+msgstr "Unité de base"
+
+msgctxt "Preferences|"
+msgid "Historic rates"
+msgstr "Taux historiques"
+
+msgctxt "Preferences|"
+msgid "Lightning"
+msgstr "Réseau Lightning"
+
+msgctxt "Preferences|"
+msgid "Create recoverable channels"
+msgstr "Créer des canaux récupérables"
+
+msgctxt "Preferences|"
+msgid "Advanced"
+msgstr "Avancé"
+
+msgctxt "ProxyConfig|"
+msgid "Address"
+msgstr "Adresse"
+
+msgctxt "ProxyConfig|"
+msgid "Port"
+msgstr "Port"
+
+msgctxt "ProxyConfig|"
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+msgctxt "ProxyConfig|"
+msgid "Password"
+msgstr "Mot de passe"
+
+msgctxt "ProxyConfigDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "RbfBumpFeeDialog|"
+msgid "Bump Fee"
+msgstr "Frais supplémentaires"
+
+msgctxt "RbfBumpFeeDialog|"
+msgid "Method"
+msgstr "Méthode"
+
+msgctxt "RbfBumpFeeDialog|"
+msgid "Options"
+msgstr "Options"
+
+msgctxt "RbfBumpFeeDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "RbfCancelDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Message"
+msgstr "Message"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Amount"
+msgstr "Montant"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Expires after"
+msgstr "Expire après"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Lightning"
+msgstr "Réseau Lightning"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Amount too low"
+msgstr "Montant trop faible"
+
+msgctxt "ReceiveDialog|"
+msgid "Status"
+msgstr "Statut"
+
+msgctxt "ReceiveDialog|"
+msgid "Message"
+msgstr "Message"
+
+msgctxt "ReceiveDialog|"
+msgid "Amount"
+msgstr "Montant"
+
+msgctxt "ReceiveDialog|"
+msgid "Copied!"
+msgstr "Copié !"
+
+msgctxt "ReceiveDialog|"
+msgid "Payment Request"
+msgstr "Demande de paiement"
+
+msgctxt "ReceiveRequests|"
+msgid "Delete"
+msgstr "Supprimer"
+
+msgctxt "RequestExpiryComboBox|"
+msgid "10 minutes"
+msgstr "10 minutes"
+
+msgctxt "RequestExpiryComboBox|"
+msgid "1 hour"
+msgstr "1 heure"
+
+msgctxt "RequestExpiryComboBox|"
+msgid "1 day"
+msgstr "1 jour"
+
+msgctxt "RequestExpiryComboBox|"
+msgid "1 week"
+msgstr "1 semaine"
+
+msgctxt "RequestExpiryComboBox|"
+msgid "Never"
+msgstr "Jamais"
+
+msgctxt "ScanDialog|"
+msgid "Cancel"
+msgstr "Annuler"
+
+msgctxt "SendDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "ServerConfig|"
+msgid "Server"
+msgstr "Serveur"
+
+msgctxt "ServerConfig|"
+msgid "Servers"
+msgstr "Serveurs"
+
+msgctxt "ServerConfig|"
+msgid "Connected"
+msgstr "Connecté"
+
+msgctxt "ServerConfigDialog|"
+msgid "Server settings"
+msgstr "Réglages serveur"
+
+msgctxt "ServerConfigDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "ServerConnectModeComboBox|"
+msgid "Auto-connect"
+msgstr "Connexion automatique"
+
+msgctxt "ServerConnectModeComboBox|"
+msgid "Manual server selection"
+msgstr "Sélection du serveur manuellement"
+
+msgctxt "ServerConnectModeComboBox|"
+msgid "Connect only to a single server"
+msgstr "Se connecter a un seul serveur uniquement"
+
+msgctxt "ServerConnectWizard|"
+msgid "Network configuration"
+msgstr "Configuration réseau"
+
+msgctxt "ServerConnectWizard|"
+msgid "Next"
+msgstr "Suivant"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Address"
+msgstr "Adresse"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Message"
+msgstr "Message"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Signature"
+msgstr "Signature"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Sign"
+msgstr "Signer"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Verify"
+msgstr "Vérifier"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Error"
+msgstr "Erreur"
+
+msgctxt "SwapDialog|"
+msgid "Mining fee"
+msgstr "Frais de minage"
+
+msgctxt "SwapDialog|"
+msgid "Ok"
+msgstr "Ok"
+
+msgctxt "SwapDialog|"
+msgid "Cancel"
+msgstr "Annuler"
+
+msgctxt "SweepDialog|"
+msgid "Sweep private keys"
+msgstr "Balayer les clés privées"
+
+msgctxt "SweepDialog|"
+msgid "WIF keys are typed in Electrum, based on script type."
+msgstr "Les touches WIF sont tapées dans Electrum, en fonction du type de script."
+
+msgctxt "SweepDialog|"
+msgid "A few examples"
+msgstr "Quelques exemples"
+
+msgctxt "TermsOfUseWizard|"
+msgid "Next"
+msgstr "Suivant"
+
+msgctxt "TxDetails|"
+msgid "Transaction is unrelated to this wallet."
+msgstr "La transaction est sans rapport avec ce portefeuille."
+
+msgctxt "TxDetails|"
+msgid "Amount received in channels"
+msgstr "Montant reçu dans les canaux"
+
+msgctxt "TxDetails|"
+msgid "Amount withdrawn from channels"
+msgstr "Montant retiré des canaux "
+
+msgctxt "TxDetails|"
+msgid "Transaction fee"
+msgstr "Frais de transaction"
+
+msgctxt "TxDetails|"
+msgid "Status"
+msgstr "Statut"
+
+msgctxt "TxDetails|"
+msgid "Mempool depth"
+msgstr "Profondeur du mempool"
+
+msgctxt "TxDetails|"
+msgid "Date"
+msgstr "Date"
+
+msgctxt "TxDetails|"
+msgid "Label"
+msgstr "Libellé"
+
+msgctxt "TxDetails|"
+msgid "Transaction ID"
+msgstr "ID de transaction"
+
+msgctxt "TxDetails|"
+msgid "Sign"
+msgstr "Signer"
+
+msgctxt "TxDetails|"
+msgid "Broadcast"
+msgstr "Diffuser"
+
+msgctxt "TxDetails|"
+msgid "Save"
+msgstr "Enregistrer"
+
+msgctxt "TxDetails|"
+msgid "Transaction added to wallet history."
+msgstr "Transaction ajoutée à l'historique du portefeuille."
+
+msgctxt "TxDetails|"
+msgid "Note: this is an offline transaction, if you want the network to see it, you need to broadcast it."
+msgstr "Remarque : ceci est une transaction hors ligne, si vous souhaitez que le réseau la voie vous devez la transmettre."
+
+msgctxt "TxDetails|"
+msgid "Error"
+msgstr "Erreur"
+
+msgctxt "TxInput|"
+msgid "swap"
+msgstr "échange"
+
+msgctxt "TxOutput|"
+msgid "swap"
+msgstr "échange"
+
+msgctxt "WCConfirmSeed|"
+msgid "Your seed is important!"
+msgstr "Votre graine est importante !"
+
+msgctxt "WCConfirmSeed|"
+msgid "If you lose your seed, your money will be permanently lost."
+msgstr "Si vous perdez votre graine, votre argent sera définitivement perdu."
+
+msgctxt "WCConfirmSeed|"
+msgid "To make sure that you have properly saved your seed, please retype it here."
+msgstr "Pour s'assurer que vous avez bien sauvegardé votre graine, merci de la réécrire ici."
+
+msgctxt "WCCreateSeed|"
+msgid "This seed will allow you to recover your wallet in case of computer failure."
+msgstr "Cette graine vous permettra de restaurer votre portefeuille en cas d'une défaillance de votre ordinateur."
+
+msgctxt "WCCreateSeed|"
+msgid "WARNING"
+msgstr "ATTENTION"
+
+msgctxt "WCCreateSeed|"
+msgid "Never disclose your seed."
+msgstr "Ne divulguez jamais votre graine."
+
+msgctxt "WCCreateSeed|"
+msgid "Never type it on a website."
+msgstr "Ne la tapez jamais sur un site web."
+
+msgctxt "WCCreateSeed|"
+msgid "Do not store it electronically."
+msgstr "Ne la stockez pas électroniquement."
+
+msgctxt "WCCreateSeed|"
+msgid "Your wallet generation seed is:"
+msgstr "La graine de génération de votre portefeuille est :"
+
+msgctxt "WCEnterExt|"
+msgid "You may extend your seed with custom words."
+msgstr "Vous pouvez rallonger votre graine avec des mots personnalisés."
+
+msgctxt "WCEnterExt|"
+msgid "Your seed extension must be saved together with your seed."
+msgstr "Votre extension de graine doit être enregistrée ensemble avec votre graine."
+
+msgctxt "WCEnterExt|"
+msgid "Note that this is NOT your encryption password."
+msgstr "Notez que ceci N'EST PAS votre mot de passe de chiffrage."
+
+msgctxt "WCHaveMasterKey|"
+msgid "Please enter the master public key (xpub) of your cosigner."
+msgstr "Veuillez enter la clé publique maîtresse (xpub) de votre cosignataire."
+
+msgctxt "WCHaveMasterKey|"
+msgid "Enter their master private key (xprv) if you want to be able to sign for them."
+msgstr "Entrez leur clé privée maîtresses (xprv) si vous souhaitez pouvoir signer pour elles."
+
+msgctxt "WCHaveSeed|"
+msgid "BIP39 seeds can be imported in Electrum, so that users can access funds locked in other wallets."
+msgstr "Des graines BIP39 peuvent être importées dans Electrum, de cette façon les utilisateurs peuvent avoir accès aux fonds bloqués dans autres portefeuilles."
+
+msgctxt "WCHaveSeed|"
+msgid "BIP39 seeds do not include a version number, which compromises compatibility with future software."
+msgstr "Les graines BIP39 n'incluent pas de numéro de version ce qui compromet la compatibilité avec les futurs logiciels."
+
+msgctxt "WCHaveSeed|"
+msgid "Seed Type"
+msgstr "Type de graine"
+
+msgctxt "WCHaveSeed|"
+msgid "Enter cosigner seed"
+msgstr "Saisir la graine du cosignataire"
+
+msgctxt "WCImport|"
+msgid "Enter a list of Bitcoin addresses (this will create a watching-only wallet), or a list of private keys."
+msgstr "Entrer une liste d'adresses Bitcoin (cela créera un portefeuille spectateur) ou une liste de clés privées."
+
+msgctxt "WCKeystoreType|"
+msgid "Create a new seed"
+msgstr "Créer une nouvelle graine"
+
+msgctxt "WCKeystoreType|"
+msgid "I already have a seed"
+msgstr "Je possède déjà une graine"
+
+msgctxt "WCKeystoreType|"
+msgid "Use a master key"
+msgstr "Utiliser une clé principale"
+
+msgctxt "WCKeystoreType|"
+msgid "Use a hardware device"
+msgstr "Utiliser un périphérique matériel"
+
+msgctxt "WCProxyConfig|"
+msgid "Proxy"
+msgstr "Proxy"
+
+msgctxt "WCScriptAndDerivation|"
+msgid "Choose the type of addresses in your wallet."
+msgstr "Sélectionnez le type d'adresses de votre portefeuille."
+
+msgctxt "WCScriptAndDerivation|"
+msgid "You can override the suggested derivation path."
+msgstr "Vous pouvez outrepasser le chemin de dérivation suggéré."
+
+msgctxt "WCScriptAndDerivation|"
+msgid "If you are not sure what this is, leave this field unchanged."
+msgstr "Si vous n'êtes pas sûr de ce que c'est, laisser ce champ tel quel."
+
+msgctxt "WCScriptAndDerivation|"
+msgid "Derivation path"
+msgstr "Chemin de dérivation"
+
+msgctxt "WCScriptAndDerivation|"
+msgid "Detect Existing Accounts"
+msgstr "Détecter les comptes existants"
+
+msgctxt "WCServerConfig|"
+msgid "Server"
+msgstr "Serveur"
+
+msgctxt "WCWalletName|"
+msgid "Wallet name"
+msgstr "Nom du portefeuille"
+
+msgctxt "WCWalletType|"
+msgid "What kind of wallet do you want to create?"
+msgstr "Quel type de portefeuille voulez-vous créer ?"
+
+msgctxt "WCWalletType|"
+msgid "Wallet with two-factor authentication"
+msgstr "Portefeuille avec authentification à deux facteurs"
+
+msgctxt "WCWalletType|"
+msgid "Multi-signature wallet"
+msgstr "Portefeuille multi-signatures"
+
+msgctxt "WCWalletType|"
+msgid "Import Bitcoin addresses or private keys"
+msgstr "Importer des adresses Bitcoin ou clés privées"
+
+msgctxt "WalletDetails|"
+msgid "HD"
+msgstr "HD"
+
+msgctxt "WalletDetails|"
+msgid "Encrypted"
+msgstr "Chiffré"
+
+msgctxt "WalletDetails|"
+msgid "HW"
+msgstr "HW"
+
+msgctxt "WalletDetails|"
+msgid "Lightning"
+msgstr "Réseau Lightning"
+
+msgctxt "WalletDetails|"
+msgid "Seed"
+msgstr "Graine"
+
+msgctxt "WalletDetails|"
+msgid "Name"
+msgstr "Nom"
+
+msgctxt "WalletDetails|"
+msgid "2FA"
+msgstr "2FA"
+
+msgctxt "WalletDetails|"
+msgid "unknown"
+msgstr "inconnu"
+
+msgctxt "WalletDetails|"
+msgid "Keystore"
+msgstr "Magasin de clés"
+
+msgctxt "WalletDetails|"
+msgid "Keystore type"
+msgstr "Type de magasin de clés"
+
+msgctxt "WalletDetails|"
+msgid "Master Public Key"
+msgstr "Clé publique maîtresse"
+
+msgctxt "WalletDetails|"
+msgid "Change Password"
+msgstr "Modifier le mot de passe"
+
+msgctxt "WalletDetails|"
+msgid "Add addresses"
+msgstr "Ajouter des adresses"
+
+msgctxt "WalletDetails|"
+msgid "Add keys"
+msgstr "Ajouter des clés"
+
+msgctxt "WalletDetails|"
+msgid "Enable Lightning"
+msgstr "Activer Lightning"
+
+msgctxt "WalletDetails|"
+msgid "Enter new password"
+msgstr "Saisir le nouveau mot de passe"
+
+msgctxt "WalletDetails|"
+msgid "Success"
+msgstr "Succès"
+
+msgctxt "WalletDetails|"
+msgid "Error"
+msgstr "Erreur"
+
+msgctxt "WalletDetails|"
+msgid "Warning"
+msgstr "Attention"
+
+msgctxt "WalletMainView|"
+msgid "Sweep"
+msgstr "Balayer"
+
+msgctxt "WalletMainView|"
+msgid "Channels"
+msgstr "Canaux"
+
+msgctxt "WalletMainView|"
+msgid "Receive"
+msgstr "Recevoir"
+
+msgctxt "WalletMainView|"
+msgid "Send"
+msgstr "Envoyer"
+
+msgctxt "WalletMainView|"
+msgid "Error"
+msgstr "Erreur"
+
+msgctxt "WalletMainView|"
+msgid "Payment failed"
+msgstr "Échec du paiement"
+
+msgctxt "WalletMainView|"
+msgid "Confirm Payment"
+msgstr "Confirmer le paiement"
+
+msgctxt "Wallets|"
+msgid "Wallets"
+msgstr "Portefeuilles"
+
+msgctxt "Wallets|"
+msgid "Active"
+msgstr "Actif"
+
+msgctxt "Wallets|"
+msgid "Not loaded"
+msgstr "Non chargé"
+
+msgctxt "Wizard|"
+msgid "Cancel"
+msgstr "Annuler"
+
+msgctxt "Wizard|"
+msgid "Back"
+msgstr "Retour"
+
+msgctxt "Wizard|"
+msgid "Next"
+msgstr "Suivant"
+
+msgctxt "Wizard|"
+msgid "Finish"
+msgstr "Terminer"
+
+msgctxt "main|"
+msgid "Network"
+msgstr "Réseau"
+
+msgctxt "main|"
+msgid "Preferences"
+msgstr "Préférences"
+
+msgctxt "main|"
+msgid "About"
+msgstr "À propos"
+
+msgctxt "main|"
+msgid "Error"
+msgstr "Erreur"
+
+msgctxt "main|"
+msgid "Close Electrum?"
+msgstr "Fermer Electrum?"
+
+msgctxt "main|"
+msgid "Payment failed"
+msgstr "Échec du paiement"
